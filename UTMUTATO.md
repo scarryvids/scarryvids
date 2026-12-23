@@ -1,0 +1,29 @@
+# Scaryvids: how one daily video is made
+
+**Every video is a YouTube Short:** vertical 9:16 (1080x1920) and always under 3 minutes, with #shorts in the description. Keep faces and subtitles out of the bottom 350 px and the right 120 px where possible, because the Shorts buttons cover them.
+
+Original Hungarian horror stories as 2D cartoons: 1080x1920, 30 fps, 60-110 s, Hungarian narration, burnt-in subtitles, music and effects.
+The reference for quality and style is `studio/mintak/osztalykep` (use this as the base). `studio/mintak/lift` has a lift, corridor, night street and a running character.
+
+## 1. Story
+- Read SZTORIK.md. Never repeat a premise, twist, monster type or main location from there.
+- Structure: a hook in the first sentence, one simple eerie rule or anomaly, 3-4 steps that each get closer, a twist that turns the opening around, and a last image or question aimed at the viewer.
+- 20-28 short spoken lines, 130-170 words, natural Hungarian. 2-3 characters. Vary heroes, places and seasons.
+- Original only: no known characters, films or creepypastas, no real people. No gore, no suicide or self-harm, no sexual content, no harm shown in detail.
+
+## 2. Build (in a work folder outside the repo)
+1. `bash studio/setup.sh /home/claude/munka`, then copy the five .py files of `studio/mintak/osztalykep` there.
+2. `hangok.py`: replace the list L with the new lines. Voices: imre = narrator, anna = child, berta = woman; pitched imre = eerie boy. Run it: it makes several takes and keeps the clearest. Reword lines that score under 0.85.
+3. `seq.py`: scene order and pauses. All timing derives from the recorded lines.
+4. `an.py`: reuse hd / body / person / mom / limb / glow / caps; write new styles (ST), places and scene functions. New scenes and props for every story, not only new text. Characters must move, blink and lip-sync (talk()).
+5. `python3 an.py t t.jpg SCENE:seconds ...` draws a contact sheet (at least one frame per scene). LOOK at it and fix cropped figures, hidden faces, hands, overlapping text.
+6. `aud.py`: music, ambience and effects timed to the new scenes.
+7. `python3 an.py full` takes about 5-8 minutes: run it in the background and wait. Then join:
+   `ffmpeg -y -f concat -i l.txt -i a.wav -map 0:v -map 1:a -c:v copy -af "loudnorm=I=-14:TP=-1.2:LRA=11" -ar 48000 -c:a aac -b:a 192k -movflags +faststart Cim_ekezet_nelkul.mp4`
+8. Check: ffprobe (1080x1920, both streams, equal length), look at about 16 frames of the finished file.
+
+## 3. Upload
+1. `bash studio/kozzetesz.sh /home/claude/munka/Cim.mp4` prints the public URL. Check it answers 200 with the right size.
+2. Zapier, YouTube (`YouTubeV4CLIAPI`), action `upload_video`: title `<Cím> | Animált rémtörténet`, a 1-2 sentence teaser + `#shorts #rémtörténet #animáció #horror`, video = the URL, category_id 1, made_for_kids false, default_language hu, default_audio_language hu, notify_subscribers false, and the privacy_status that the scheduled task states.
+3. Upload once only. If the result is unclear, look for the video on the channel before trying again.
+4. Add a row to SZTORIK.md (date, title, premise and twist, video id, status), commit to main and push.
