@@ -28,6 +28,12 @@ The reference for quality and style is `studio/mintak/osztalykep` (use this as t
 - Fixed so far: the primary school with the class photo of 25 (Az osztálykép; Bence now lives in Dóri's place, Dóri is in the photo). The six-storey block with a seventh floor (A hetedik emelet; not published, so do not rely on it).
 - Add each new place and lasting fact to this list in one line.
 
+### Two channels - never mix them up
+- Hungarian: Scaryvids, UC-PLp1JyfDMYmeBS3JgbVfQ (the default Zapier YouTube connection). English: scarryvideosEN, UCXWGptf7keAtJdB-ZiARsiA (the connection titled "YouTube #2"; pass its connection_id).
+- Before every upload, look up the channel of the connection and check the id. The daily task is for the Hungarian channel only.
+- English sample: `studio/mintak/hoember_en` (snowman, snowy yard, window, house, spring street). Its voices are Kokoro v1.0 (Apache-2.0, `kokoro-multi-lang-v1_0` from the sherpa-onnx tts-models release, unpacked as `kok`), fine for monetised videos. `an.py` there uses `chars.py` for the shared characters.
+- English format that did well in December 2026: "If your ___ ever ___... DON'T ___", 50-65 s, second person, one rule. Always our own idea, never someone else's story.
+
 ## 1. Story
 - TERV.md holds the planned stories by date and slot. Use the one for this slot. When the plan has run out, or in the 20:00 run on Sundays, look at what is popular now (YouTube search ordered by views, last 30 days, Hungarian and foreign, then the real view counts), compare with the channel's own numbers, and write the ideas of the next 7 days (21) into TERV.md. Vary the type of twist and the feeling (fear, sadness, relief, dark humour) from slot to slot. With three a day, sameness is the biggest danger: the three videos of a day must differ in place, main colours, hero, music, shot order and the way the first line is worded (not every one starts with "Homályváron").
 - Story check before drawing, honestly, and rewrite until all are true:
