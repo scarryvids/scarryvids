@@ -2,11 +2,17 @@
 
 **Every video is a YouTube Short:** vertical 9:16 (1080x1920) and always under 3 minutes, with #shorts in the description. Keep faces and subtitles out of the bottom 350 px and the right 120 px where possible, because the Shorts buttons cover them.
 
-Original Hungarian horror stories as 2D cartoons: 1080x1920, 30 fps, 60-110 s, Hungarian narration, burnt-in subtitles, music and effects.
+Original Hungarian horror stories as 2D cartoons: 1080x1920, 30 fps, 70-95 s, Hungarian narration, burnt-in subtitles, music and effects.
 The reference for quality and style is `studio/mintak/osztalykep` (use this as the base). `studio/mintak/lift` has a lift, corridor, night street and a running character.
 
 ## 0. Growth rules (the owner's growth plan, 2026-12-23)
-- Aim for 60-75 s. The first frame already shows the anomaly (no title card); the first spoken line has at most 8 words.
+- Research of 2026-12-23 (YouTube view counts, small sample from search, so a direction and not a law):
+  - Hungarian Shorts built on "in this town there is a rule" reached 338 000, 181 000, 136 000 and 9 000 views. Eight Hungarian "something happened in my flat" Shorts reached 140-290 each.
+  - Abroad the same pattern leads: villages and towns with one strange rule had 1.3-5.5 million views; mirror, "two mothers" and "each night a little closer" stories 2.5-3.5 million.
+  - The Hungarian winners were 89-122 s long, so length is not the enemy, slow parts are.
+  - Take the pattern only. Never copy a story, title, character or look: interchangeable videos cannot earn money and bore viewers.
+- So: the FIRST spoken line states the strange rule of Homályvár, and the title is that rule or a warning in plain words (up to 60 characters, at most one emoji), e.g. "Ne nézz az üres székre 😨", then " #shorts".
+- Aim for 70-95 s. The first frame already shows the anomaly (no title card); the first spoken line has at most 8 words.
 - Something new happens about every 10 s. The ending leads back to the opening, so a replay makes sense.
 - Last image: a question to the viewer plus the on-screen text "Iratkozz fel, holnap új történet jön." It must be readable and stay inside the safe area.
 - Do not use the same structure or type of ending as the previous video (YouTube does not pay for templated content). Use the owner's own ideas first when there are any.
@@ -21,9 +27,19 @@ The reference for quality and style is `studio/mintak/osztalykep` (use this as t
 - Add each new place and lasting fact to this list in one line.
 
 ## 1. Story
+- TERV.md holds the planned stories by date. Use today's. When the plan has run out, or on Sundays, look at what is popular now (YouTube search ordered by views, last 30 days, Hungarian and foreign, then the real view counts), compare with the channel's own numbers, and write the next 7 ideas into TERV.md. Vary the type of twist and the feeling (fear, sadness, relief, dark humour) from day to day.
+- Story check before drawing, honestly, and rewrite until all are true:
+  1. The rule fits in one sentence and a 10-year-old can retell the story.
+  2. The hero wants something and makes a choice; things do not only happen to them.
+  3. Every step raises the danger; no line can be cut without loss.
+  4. The twist cannot be guessed at half time, but two clues planted earlier make it fair.
+  5. The last 10 s hold the strongest picture and give a new meaning to the first line.
+  6. There is one moment of real feeling, not only a scare.
+  7. It ends with a question people want to answer in a comment.
+- If no planned idea passes, invent five others, compare them on these points, and take the best.
 - Read SZTORIK.md. Never repeat a premise, twist, monster type or main location from there.
 - Structure: a hook in the first sentence, one simple eerie rule or anomaly, 3-4 steps that each get closer, a twist that turns the opening around, and a last image or question aimed at the viewer.
-- 20-28 short spoken lines, 130-170 words, natural Hungarian. 2-3 characters. Vary heroes, places inside Homályvár and seasons.
+- 20-26 short spoken lines, 120-160 words, natural Hungarian. 2-3 characters. Vary heroes, places inside Homályvár and seasons.
 - Original only: no known characters, films or creepypastas, no real people. No gore, no suicide or self-harm, no sexual content, no harm shown in detail.
 
 ## 2. Build (in a work folder outside the repo)
@@ -39,6 +55,6 @@ The reference for quality and style is `studio/mintak/osztalykep` (use this as t
 
 ## 3. Upload
 1. `bash studio/kozzetesz.sh /home/claude/munka/Cim.mp4` prints the public URL. Check it answers 200 with the right size.
-2. Zapier, YouTube (`YouTubeV4CLIAPI`), action `upload_video`: title `<Cím> | Animált rémtörténet`, a 1-2 sentence teaser + `#shorts #rémtörténet #animáció #horror`, video = the URL, category_id 1, made_for_kids false, default_language hu, default_audio_language hu, notify_subscribers false, and the privacy_status that the scheduled task states.
+2. Zapier, YouTube (`YouTubeV4CLIAPI`), action `upload_video`: title as in the growth rules, a 1-2 sentence teaser + `#shorts #rémtörténet #animáció #horror`, video = the URL, category_id 1, made_for_kids false, default_language hu, default_audio_language hu, notify_subscribers false, and the privacy_status that the scheduled task states.
 3. Upload once only. If the result is unclear, look for the video on the channel before trying again.
 4. Add a row to SZTORIK.md (date, title, premise and twist, video id, status), commit to main and push.
