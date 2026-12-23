@@ -1,4 +1,6 @@
-# Scaryvids: how one daily video is made
+# Scaryvids: how each video is made
+
+**Three videos a day (the owner's decision, 2026-12-23): public at 08:00, 17:00 and 20:00 Europe/Budapest.** Each run makes one, for the next slot. Upload it privately as soon as it is ready, check it, wait for the slot, then make it public. If it is ready late, publish it at once; never before its slot. Quality comes before the count: if a video is not good enough, leave it private and say so.
 
 **Every video is a YouTube Short:** vertical 9:16 (1080x1920) and always under 3 minutes, with #shorts in the description. Keep faces and subtitles out of the bottom 350 px and the right 120 px where possible, because the Shorts buttons cover them.
 
@@ -14,9 +16,9 @@ The reference for quality and style is `studio/mintak/osztalykep` (use this as t
 - So: the FIRST spoken line states the strange rule of Homályvár, and the title is that rule or a warning in plain words (up to 60 characters, at most one emoji), e.g. "Ne nézz az üres székre 😨", then " #shorts".
 - Aim for 70-95 s. The first frame already shows the anomaly (no title card); the first spoken line has at most 8 words.
 - Something new happens about every 10 s. The ending leads back to the opening, so a replay makes sense.
-- Last image: a question to the viewer plus the on-screen text "Iratkozz fel, holnap új történet jön." It must be readable and stay inside the safe area.
+- Last image: a question to the viewer plus the on-screen text "Iratkozz fel, naponta három új történet!" It must be readable and stay inside the safe area.
 - Do not use the same structure or type of ending as the previous video (YouTube does not pay for templated content). Use the owner's own ideas first when there are any.
-- Sundays (Europe/Budapest): read views, likes and comments of all videos on the channel, and add a 3-line plain summary to the message: best story, weakest story, one thing to change. Ask the owner for a screenshot of the viewed/swiped figure.
+- Sundays (Europe/Budapest), 20:00 run only: read views, likes and comments of all videos on the channel, and add a 3-line plain summary to the message: best story, weakest story, one thing to change, and which slot works best. Ask the owner for a screenshot of the viewed/swiped figure.
 - Voices: the copies that setup.sh downloads are the OLD versions (MODEL_CARD says "Finetuned from U.S. English lessac voice") and do not qualify for commercial use. The versions retrained in late 2026 on huggingface.co/rhasspy/piper-voices do (imre: rdh base; anna, berta: hifi_tts_92 base, credit Hi-Fi TTS, CC BY 4.0, in the description). Switch once that site is reachable; check the MODEL_CARD.
 
 ### Homályvár (the shared town, the owner's decision)
@@ -27,7 +29,7 @@ The reference for quality and style is `studio/mintak/osztalykep` (use this as t
 - Add each new place and lasting fact to this list in one line.
 
 ## 1. Story
-- TERV.md holds the planned stories by date. Use today's. When the plan has run out, or on Sundays, look at what is popular now (YouTube search ordered by views, last 30 days, Hungarian and foreign, then the real view counts), compare with the channel's own numbers, and write the next 7 ideas into TERV.md. Vary the type of twist and the feeling (fear, sadness, relief, dark humour) from day to day.
+- TERV.md holds the planned stories by date and slot. Use the one for this slot. When the plan has run out, or in the 20:00 run on Sundays, look at what is popular now (YouTube search ordered by views, last 30 days, Hungarian and foreign, then the real view counts), compare with the channel's own numbers, and write the ideas of the next 7 days (21) into TERV.md. Vary the type of twist and the feeling (fear, sadness, relief, dark humour) from slot to slot. With three a day, sameness is the biggest danger: the three videos of a day must differ in place, main colours, hero, music, shot order and the way the first line is worded (not every one starts with "Homályváron").
 - Story check before drawing, honestly, and rewrite until all are true:
   1. The rule fits in one sentence and a 10-year-old can retell the story.
   2. The hero wants something and makes a choice; things do not only happen to them.
@@ -57,4 +59,4 @@ The reference for quality and style is `studio/mintak/osztalykep` (use this as t
 1. `bash studio/kozzetesz.sh /home/claude/munka/Cim.mp4` prints the public URL. Check it answers 200 with the right size.
 2. Zapier, YouTube (`YouTubeV4CLIAPI`), action `upload_video`: title as in the growth rules, a 1-2 sentence teaser + `#shorts #rémtörténet #animáció #horror`, video = the URL, category_id 1, made_for_kids false, default_language hu, default_audio_language hu, notify_subscribers false, and the privacy_status that the scheduled task states.
 3. Upload once only. If the result is unclear, look for the video on the channel before trying again.
-4. Add a row to SZTORIK.md (date, title, premise and twist, video id, status), commit to main and push.
+4. Add a row to SZTORIK.md (date with slot such as `2026-12-24 08:00`, title, premise and twist, video id, status), commit to main and push.
