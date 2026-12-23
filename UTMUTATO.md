@@ -45,7 +45,7 @@ The reference for quality and style is `studio/mintak/osztalykep` (use this as t
   6. There is one moment of real feeling, not only a scare.
   7. It ends with a question people want to answer in a comment.
 - If no planned idea passes, invent five others, compare them on these points, and take the best.
-- Read SZTORIK.md. Never repeat a premise, twist, monster type or main location from there.
+- Read SZTORIK.md and ANGOL_SZTORIK.md (the English channel; its stories must not be repeated here either). Never repeat a premise, twist, monster type or main location from there.
 - Structure: a hook in the first sentence, one simple eerie rule or anomaly, 3-4 steps that each get closer, a twist that turns the opening around, and a last image or question aimed at the viewer.
 - 20-26 short spoken lines, 120-160 words, natural Hungarian. 2-3 characters. Vary heroes, places inside Homályvár and seasons.
 - Original only: no known characters, films or creepypastas, no real people. No gore, no suicide or self-harm, no sexual content, no harm shown in detail.

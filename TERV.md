@@ -6,11 +6,11 @@ Morning: lighter, funny or tender. 17:00: mystery with feeling. 20:00: the scari
 
 The slots of 12-28 to 12-31 are filled on Sunday 12-27 by the 20:00 run, except the one fixed below.
 
-## 12-24 08:00 · A hóember
-- Hook: "Homályváron a hóembert arccal a falnak fordítjuk." Rule: at night it must not see into the house.
-- Steps: Luca forgets; first night it stands a metre closer; second night at the window; third night inside the porch, its twig arm raised.
-- Twist: it is not reaching for her. It points behind her: the wardrobe door is open. It was coming to warn her. We turn them away because they see what lives with us.
-- Last image: every snowman in the street points at a different house, the last one at the viewer.
+## 12-24 08:00 · A köd
+- Hook: "Nálunk a ködnek is illik köszönni." Rule: greet the fog politely, it greets you back.
+- Steps: Olivér (10) laughs and says nothing; the fog follows him, holds the gate open, puts his dropped cap on the fence, always one step nearer; it blocks his way home.
+- Twist: it is not angry. It pushes him to the frozen lake path, where his grandmother has lost her way. It has been trying to tell him all along.
+- Last image: next morning the whole class greets the fog. One voice too many answers. Feeling: relief.
 
 ## 12-24 17:00 · Az üres szék
 - Hook: "Szenteste eggyel több tányért teszünk az asztalra." Rule: in Homályvár nobody may look at the extra seat.
@@ -24,11 +24,11 @@ The slots of 12-28 to 12-31 are filled on Sunday 12-27 by the 20:00 run, except 
 - Twist: it passes every dark house and stops only at his. The lamps never kept it away: they show where somebody is home.
 - Last image: he switches the torch off. In the dark a voice behind him: "Köszönöm. Zavarta a szemem."
 
-## 12-25 08:00 · A köd
-- Hook: "Nálunk a ködnek is illik köszönni." Rule: greet the fog politely, it greets you back.
-- Steps: Olivér (10) laughs and says nothing; the fog follows him, holds the gate open, puts his dropped cap on the fence, always one step nearer; it blocks his way home.
-- Twist: it is not angry. It pushes him to the frozen lake path, where his grandmother has lost her way. It has been trying to tell him all along.
-- Last image: next morning the whole class greets the fog. One voice too many answers. Feeling: relief.
+## 12-25 08:00 · Az eggyel több ajándék
+- Hook: "Ha eggyel több ajándék van a fa alatt, ne bontsd ki."
+- Steps: karácsony reggel Janka (9) counts one box too many, no name on it; something small knocks inside; each time she looks away it stands nearer; her own name slowly appears on the label. She decides to open it, because the knocking sounds like a call for help.
+- Twist: inside is a tiny living room with a tiny family and a tree, and a tiny girl who is just lifting the lid of a box. They all look up at Janka, frightened.
+- Last image: above Janka the ceiling creaks and slowly lifts. Light, humorous shiver. Question: "Te kibontottad volna?"
 
 ## 12-25 17:00 · A hangosbemondó
 - Hook: "Este tízkor bemondják, ki nem ért haza." Rule: if you hear a name, light a candle and do not go out.
