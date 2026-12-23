@@ -30,7 +30,7 @@ The reference for quality and style is `studio/mintak/osztalykep` (use this as t
 
 ### Two channels - never mix them up
 - Hungarian: Scaryvids, UC-PLp1JyfDMYmeBS3JgbVfQ (the default Zapier YouTube connection). English: scarryvideosEN, UCXWGptf7keAtJdB-ZiARsiA (the connection titled "YouTube #2"; pass its connection_id).
-- Before every upload, look up the channel of the connection and check the id. The daily task is for the Hungarian channel only.
+- Before every upload, look up the channel of the connection and check the id. The daily Hungarian task is for the Hungarian channel only; the English channel has its own ANGOL_UTMUTATO.md. Read ANGOL_SZTORIK.md too, and do not use its stories or the idea bank of ANGOL_UTMUTATO.md on the Hungarian channel.
 - English sample: `studio/mintak/hoember_en` (snowman, snowy yard, window, house, spring street). Its voices are Kokoro v1.0 (Apache-2.0, `kokoro-multi-lang-v1_0` from the sherpa-onnx tts-models release, unpacked as `kok`), fine for monetised videos. `an.py` there uses `chars.py` for the shared characters.
 - English format that did well in December 2026: "If your ___ ever ___... DON'T ___", 50-65 s, second person, one rule. Always our own idea, never someone else's story.
 
