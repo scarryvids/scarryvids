@@ -13,7 +13,7 @@ The reference for quality and style is `studio/mintak/osztalykep` (use this as t
 
 ## 2. Build (in a work folder outside the repo)
 1. `bash studio/setup.sh /home/claude/munka`, then copy the five .py files of `studio/mintak/osztalykep` there.
-2. `hangok.py`: replace the list L with the new lines. Voices: imre = narrator, anna = child, berta = woman; pitched imre = eerie boy. Run it: it makes several takes and keeps the clearest. Reword lines that score under 0.85.
+2. `hangok.py`: replace the list L with the new lines. Voices: imre = narrator, anna = child, berta = woman; pitched imre = eerie boy. Run it in the background (5-6 minutes): it makes several takes and keeps the clearest. Reword lines that score under 0.85.
 3. `seq.py`: scene order and pauses. All timing derives from the recorded lines.
 4. `an.py`: reuse hd / body / person / mom / limb / glow / caps; write new styles (ST), places and scene functions. New scenes and props for every story, not only new text. Characters must move, blink and lip-sync (talk()).
 5. `python3 an.py t t.jpg SCENE:seconds ...` draws a contact sheet (at least one frame per scene). LOOK at it and fix cropped figures, hidden faces, hands, overlapping text.
