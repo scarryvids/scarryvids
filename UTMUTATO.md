@@ -13,10 +13,17 @@ The reference for quality and style is `studio/mintak/osztalykep` (use this as t
 - Sundays (Europe/Budapest): read views, likes and comments of all videos on the channel, and add a 3-line plain summary to the message: best story, weakest story, one thing to change. Ask the owner for a screenshot of the viewed/swiped figure.
 - Voices: the copies that setup.sh downloads are the OLD versions (MODEL_CARD says "Finetuned from U.S. English lessac voice") and do not qualify for commercial use. The versions retrained in late 2026 on huggingface.co/rhasspy/piper-voices do (imre: rdh base; anna, berta: hifi_tts_92 base, credit Hi-Fi TTS, CC BY 4.0, in the description). Switch once that site is reachable; check the MODEL_CARD.
 
+### Homályvár (the shared town, the owner's decision)
+- Every story takes place in Homályvár, an invented small Hungarian town that is always a little foggy. Name it once, in speech or on a sign. The place inside the town is new every time.
+- Each story stands alone: a first-time viewer must understand everything.
+- Hide one small visual nod to an earlier story in each video (a poster, a name on a doorbell, a photo on a wall). Do not explain it.
+- Fixed so far: the primary school with the class photo of 25 (Az osztálykép; Bence now lives in Dóri's place, Dóri is in the photo). The six-storey block with a seventh floor (A hetedik emelet; not published, so do not rely on it).
+- Add each new place and lasting fact to this list in one line.
+
 ## 1. Story
 - Read SZTORIK.md. Never repeat a premise, twist, monster type or main location from there.
 - Structure: a hook in the first sentence, one simple eerie rule or anomaly, 3-4 steps that each get closer, a twist that turns the opening around, and a last image or question aimed at the viewer.
-- 20-28 short spoken lines, 130-170 words, natural Hungarian. 2-3 characters. Vary heroes, places and seasons.
+- 20-28 short spoken lines, 130-170 words, natural Hungarian. 2-3 characters. Vary heroes, places inside Homályvár and seasons.
 - Original only: no known characters, films or creepypastas, no real people. No gore, no suicide or self-harm, no sexual content, no harm shown in detail.
 
 ## 2. Build (in a work folder outside the repo)
