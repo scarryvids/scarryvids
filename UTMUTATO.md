@@ -5,6 +5,14 @@
 Original Hungarian horror stories as 2D cartoons: 1080x1920, 30 fps, 60-110 s, Hungarian narration, burnt-in subtitles, music and effects.
 The reference for quality and style is `studio/mintak/osztalykep` (use this as the base). `studio/mintak/lift` has a lift, corridor, night street and a running character.
 
+## 0. Growth rules (the owner's growth plan, 2026-12-23)
+- Aim for 60-75 s. The first frame already shows the anomaly (no title card); the first spoken line has at most 8 words.
+- Something new happens about every 10 s. The ending leads back to the opening, so a replay makes sense.
+- Last image: a question to the viewer plus the on-screen text "Iratkozz fel, holnap új történet jön." It must be readable and stay inside the safe area.
+- Do not use the same structure or type of ending as the previous video (YouTube does not pay for templated content). Use the owner's own ideas first when there are any.
+- Sundays (Europe/Budapest): read views, likes and comments of all videos on the channel, and add a 3-line plain summary to the message: best story, weakest story, one thing to change. Ask the owner for a screenshot of the viewed/swiped figure.
+- Voices: the copies that setup.sh downloads are the OLD versions (MODEL_CARD says "Finetuned from U.S. English lessac voice") and do not qualify for commercial use. The versions retrained in late 2026 on huggingface.co/rhasspy/piper-voices do (imre: rdh base; anna, berta: hifi_tts_92 base, credit Hi-Fi TTS, CC BY 4.0, in the description). Switch once that site is reachable; check the MODEL_CARD.
+
 ## 1. Story
 - Read SZTORIK.md. Never repeat a premise, twist, monster type or main location from there.
 - Structure: a hook in the first sentence, one simple eerie rule or anomaly, 3-4 steps that each get closer, a twist that turns the opening around, and a last image or question aimed at the viewer.
