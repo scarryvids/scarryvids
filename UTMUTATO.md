@@ -36,6 +36,7 @@ The reference for quality and style is `studio/mintak/osztalykep` (use this as t
 - Each story stands alone: a first-time viewer must understand everything.
 - Hide one small visual nod to an earlier story in each video (a poster, a name on a doorbell, a photo on a wall). Do not explain it.
 - Fixed so far: the primary school with the class photo of 25 (Az osztálykép; Bence now lives in Dóri's place, Dóri is in the photo). The six-storey block with a seventh floor (A hetedik emelet; not published, so do not rely on it).
+- The fog (Ha nem köszönsz a ködnek, 2026-12-24): a tall, soft white figure with dark eyes; it greets back and walks people home. Also seen: the main street, the frozen lake with the warning sign, Olivér (yellow hat, green coat, house number 7) and his grandmother (red scarf).
 - Add each new place and lasting fact to this list in one line.
 
 ### Two channels - never mix them up
