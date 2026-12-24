@@ -25,7 +25,7 @@ Zapier YouTube GET: `search` (type video, videoDuration short, order viewCount, 
 
 ## 3. Not templated (checked before drawing)
 Compare with the last six rows of ANGOL_SZTORIK.md:
-- A different format from the last two videos, and any one format at most twice in six. Formats: rule ("If your ___ ever ___"), POV message, list of rules, found object, dialogue only, countdown, map or app screen, job on the night shift, letter, legend told by an old person.
+- A different format from the last two videos, and any one format at most twice in six. Formats: rule ("If your ___ ever ___"), POV message, list of rules, found object, dialogue only, countdown, map or app screen, job on the night shift, letter, legend told by an old person, "In this town..." (one strange town law and what it hides), "What if..." (one everyday thing changes for everybody). The last two were added by the owner on 2026-12-24: both must be scary and stay original, each needs a new town or world every time, and the twist limits above apply to them too.
 - A different main place, palette and season or weather from the last two. A different main character.
 - A different type of ending from the last video (role swap, wrong assumption, loop, it was protecting you, the count is off, the message was from you).
 - Title shapes vary: at most two "If your..." titles in six. The closing on-screen question is new each time; the call to subscribe is short and worded differently.
@@ -60,3 +60,10 @@ In the Sunday evening slot, read views, likes and comments of the last 21 videos
 - Grandma's quilt gains a square for every visitor. There is a square for someone nobody remembers letting in.
 - A snow globe shows your street. Someone shook it, and outside it starts to snow. In July.
 - The last bus has one rule: never sit behind the passenger with wet shoes. The floor is dry until your stop is called.
+- In this town, nobody may look up after 9 p.m. A new neighbour does, and sees only stars. Next morning the town is relieved: they were waiting for someone it had not counted yet.
+- In this town, every house keeps one light on for a person who never lived there. Tonight all of them are switched off, one by one, toward your street.
+- In this town, the church bell rings once for each person asleep. The town has 212 people. Last night it rang 213 times.
+- In this town, every front door is painted on. People smile and say the real one is round the back. There is no back.
+- What if shadows came home later than we do? Yours gets in at midnight, wipes its feet, and is holding someone's hand.
+- What if everyone on Earth had the same dream? In it, a man reads out names. People whose name was read cannot remember the dream.
+- What if mirrors ran one minute late? Useful, until you see your room in one with the door already open.
