@@ -57,5 +57,4 @@ In the Sunday evening slot, read views, likes and comments of the last 21 videos
 - The baby monitor only plays what will be said tomorrow. Tonight it is silent.
 - Grandma's quilt gains a square for every visitor. There is a square for someone nobody remembers letting in.
 - A snow globe shows your street. Someone shook it, and outside it starts to snow. In July.
-- The lighthouse keeper must write down every ship. One page is already filled in with tomorrow's date and his own name as cargo.
 - The last bus has one rule: never sit behind the passenger with wet shoes. The floor is dry until your stop is called.
