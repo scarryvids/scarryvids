@@ -1,5 +1,7 @@
 # scarryvideosEN: how the English videos are made
 
+**From 2026-12-24 the owner wants TWO English videos a day, morning and evening (New York time). There is no afternoon video. This replaces every mention of three a day.** Reason: Zapier seems to allow about 5 YouTube uploads a day for both channels together (3 Hungarian + 2 English), so never upload the same video twice.
+
 Channel: scarryvideosEN, @scarryvideosen, UCXWGptf7keAtJdB-ZiARsiA. In Zapier it is the YouTube connection titled "YouTube #2". Before every upload, look up the channel of the connection and compare the id. Never upload to the Hungarian channel (UC-PLp1JyfDMYmeBS3JgbVfQ) from here.
 
 Owner's decisions (2026-12-23): three public videos a day, timed for viewers abroad; in the style of what is trending; never templated; the best stories possible; never the same stories as the Hungarian channel.
