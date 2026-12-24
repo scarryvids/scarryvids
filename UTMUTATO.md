@@ -4,7 +4,16 @@
 
 **Every video is a YouTube Short:** vertical 9:16 (1080x1920) and always under 3 minutes, with #shorts in the description. Keep faces and subtitles out of the bottom 350 px and the right 120 px where possible, because the Shorts buttons cover them.
 
-Original Hungarian horror stories as 2D cartoons: 1080x1920, 30 fps, 70-95 s, Hungarian narration, burnt-in subtitles, music and effects.
+**Two looks, by slot (the owner's decision, 2026-12-24; from 12-25 on, the 12-24 videos are all in the cartoon look):**
+| Slot | Look | Length | Content |
+|---|---|---|---|
+| 08:00 | Homályvár cartoon (`studio/mintak/osztalykep`) | 70-95 s | as in the growth rules below |
+| 17:00 | drawn, real-looking people (`studio/mintak/hosszu`) | 25-45 s | one complete, more grown-up scary story |
+| 20:00 | drawn, real-looking people (`studio/mintak/hosszu`) | 25-55 s | a teaser for a long video, or a complete story (section 4) |
+
+**Voice (the owner rejected the old narrator and chose this one):** the narrator is ALWAYS Supertonic 3 voice 9 (`studio/hang.py`). Do not use the old Piper voices. In every description write: "A narráció gépi hanggal (Supertonic 3), az animáció mesterséges intelligencia segítségével készült."
+
+The cartoon look: original Hungarian horror stories as 2D cartoons: 1080x1920, 30 fps, 70-95 s, Hungarian narration, burnt-in subtitles, music and effects.
 The reference for quality and style is `studio/mintak/osztalykep` (use this as the base). `studio/mintak/lift` has a lift, corridor, night street and a running character.
 
 ## 0. Growth rules (the owner's growth plan, 2026-12-23)
@@ -19,10 +28,11 @@ The reference for quality and style is `studio/mintak/osztalykep` (use this as t
 - Last image: a question to the viewer plus the on-screen text "Iratkozz fel, naponta három új történet!" It must be readable and stay inside the safe area.
 - Do not use the same structure or type of ending as the previous video (YouTube does not pay for templated content). Use the owner's own ideas first when there are any.
 - Sundays (Europe/Budapest), 20:00 run only: read views, likes and comments of all videos on the channel, and add a 3-line plain summary to the message: best story, weakest story, one thing to change, and which slot works best. Ask the owner for a screenshot of the viewed/swiped figure.
-- Voices: the copies that setup.sh downloads are the OLD versions (MODEL_CARD says "Finetuned from U.S. English lessac voice") and do not qualify for commercial use. The versions retrained in late 2026 on huggingface.co/rhasspy/piper-voices do (imre: rdh base; anna, berta: hifi_tts_92 base, credit Hi-Fi TTS, CC BY 4.0, in the description). Switch once that site is reachable; check the MODEL_CARD.
+- Voices: Supertonic 3 (OpenRAIL-M licence: commercial use of the output is allowed, but the viewer must be told that it is machine generated; that is why the description line is required).
 
 ### Homályvár (the shared town, the owner's decision)
-- Every story takes place in Homályvár, an invented small Hungarian town that is always a little foggy. Name it once, in speech or on a sign. The place inside the town is new every time.
+- Every cartoon (08:00) story takes place in Homályvár; the drawn 17:00 and 20:00 stories may, but need not.
+- It is an invented small Hungarian town that is always a little foggy. Name it once, in speech or on a sign. The place inside the town is new every time.
 - Each story stands alone: a first-time viewer must understand everything.
 - Hide one small visual nod to an earlier story in each video (a poster, a name on a doorbell, a photo on a wall). Do not explain it.
 - Fixed so far: the primary school with the class photo of 25 (Az osztálykép; Bence now lives in Dóri's place, Dóri is in the photo). The six-storey block with a seventh floor (A hetedik emelet; not published, so do not rely on it).
@@ -52,7 +62,7 @@ The reference for quality and style is `studio/mintak/osztalykep` (use this as t
 
 ## 2. Build (in a work folder outside the repo)
 1. `bash studio/setup.sh /home/claude/munka`, then copy the five .py files of `studio/mintak/osztalykep` there.
-2. `hangok.py`: replace the list L with the new lines. Voices: imre = narrator, anna = child, berta = woman; pitched imre = eerie boy. Run it in the background (5-6 minutes): it makes several takes and keeps the clearest. Reword lines that score under 0.85.
+2. `hangok.py`: replace the list L with the new lines. Copy `studio/hang.py` next to it. The labels stay (imre = narrator, anna = child, berta = woman, fiu = eerie boy) because an.py may use them; the voice behind each label is a Supertonic number. It takes about 2 minutes, makes several takes and keeps the clearest. Reword lines that score under 0.85.
 3. `seq.py`: scene order and pauses. All timing derives from the recorded lines.
 4. `an.py`: reuse hd / body / person / mom / limb / glow / caps; write new styles (ST), places and scene functions. New scenes and props for every story, not only new text. Characters must move, blink and lip-sync (talk()).
 5. `python3 an.py t t.jpg SCENE:seconds ...` draws a contact sheet (at least one frame per scene). LOOK at it and fix cropped figures, hidden faces, hands, overlapping text.
@@ -63,6 +73,21 @@ The reference for quality and style is `studio/mintak/osztalykep` (use this as t
 
 ## 3. Upload
 1. `bash studio/kozzetesz.sh /home/claude/munka/Cim.mp4` prints the public URL. Check it answers 200 with the right size.
-2. Zapier, YouTube (`YouTubeV4CLIAPI`), action `upload_video`: title as in the growth rules, a 1-2 sentence teaser + `#shorts #rémtörténet #animáció #horror`, video = the URL, category_id 1, made_for_kids false, default_language hu, default_audio_language hu, notify_subscribers false, and the privacy_status that the scheduled task states.
+2. Zapier, YouTube (`YouTubeV4CLIAPI`), action `upload_video`: title as in the growth rules, a 1-2 sentence teaser + the machine-voice line + `#shorts #rémtörténet #animáció #horror`, video = the URL, category_id 1, made_for_kids false, default_language hu, default_audio_language hu, notify_subscribers false, and the privacy_status that the scheduled task states.
 3. Upload once only. If the result is unclear, look for the video on the channel before trying again.
 4. Add a row to SZTORIK.md (date with slot such as `2026-12-24 08:00`, title, premise and twist, video id, status), commit to main and push.
+
+## 4. The drawn look (17:00, 20:00 and the long videos)
+- The owner's wish: like a drawn series with real-looking people (strong outlines, flat shadows, night light, close faces), no cute cartoon children. The look is our own. Never trace or copy pictures, characters or stories of other channels.
+- Files in `studio/mintak/hosszu`: `st.py` drawing basics, `cast.py` + `sample.py` people, `bg.py` places, `script.py` lines, `hangok.py` voices, `film.py` shots, `aud.py` music and effects, `thumb.py` thumbnail, `rovid.py` a finished vertical example. Copy all of it plus `studio/hang.py` to the work folder and make a folder `v`.
+- Order: write script.py -> `python3 hangok.py` -> shots -> `film.py info` (length) -> `film.py t FIRST LAST .6 t.jpg` (contact sheet, look at it) -> aud.py for the new timing -> `film.py full` in the background -> join as in section 2.
+- Vertical: `ALLO=1` (rovid.py sets it) gives 1080x1920. Each shot has a focus x: the point of the wide picture in the middle of the phone screen, about 607 px of 1920 are visible. Use one person per shot, or move two people close together. Faces must not be cut in half.
+- A Short tells: hook (first line, under 8 words, already strange) -> two or three steps -> twist -> last picture. Every 2-4 s a new picture. First person ("Éjszakás voltam a benzinkúton...") works well. Heroes are adults or older teenagers with a job or an errand; everyday places.
+- The ideas of TERV.md for 17:00 and 20:00 were written for 80 s cartoons with children. Keep the hook and the twist, make the hero older where the twist allows it, and cut to the essential steps. If an idea does not survive this, invent a better one that fits.
+- **20:00 teaser:** only if a long video on the channel is PUBLIC (check it) and one of its stories has had no teaser yet (SZTORIK.md). Tell that story up to its most exciting point, stop there, end card "A végét a hosszú videóban nézd meg!", title of the long video in the description. Never spoil the twist. Otherwise make a complete story.
+- No gore, no harm shown in detail, no suicide or self-harm, no sexual content, no real persons, brands or logos.
+
+## 5. The weekly long video (Sundays 18:30, Europe/Budapest)
+- 1920x1080, 8-12 minutes, three separate stories with one theme, in the drawn look; the next story starts at once, no long intro. Chapters in the description, no #shorts, a thumbnail of 1280x720.
+- The first one ("3 félelmetes TÉLI történet") is private until the owner says yes. Until then do not touch its visibility and do not make teasers for it.
+- Big files: `bash studio/kozzetesz.sh FILE hosszu` puts it on its own branch, so the daily videos do not overwrite it. GitHub refuses files over 100 MiB (104 857 600 bytes).

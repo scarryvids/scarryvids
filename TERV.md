@@ -4,6 +4,8 @@ Three slots a day (Europe/Budapest): 08:00, 17:00, 20:00. Each run takes the ide
 
 Morning: lighter, funny or tender. 17:00: mystery with feeling. 20:00: the scariest of the day.
 
+**From 12-25 the 17:00 and 20:00 videos are 25-55 s in the drawn look with older heroes (UTMUTATO.md, section 4). Shorten the ideas below accordingly. At 20:00 a teaser comes first when a long video is public.**
+
 The slots of 12-28 to 12-31 are filled on Sunday 12-27 by the 20:00 run, except the one fixed below.
 
 ## 12-24 08:00 · A köd
