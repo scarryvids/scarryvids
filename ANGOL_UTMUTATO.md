@@ -64,6 +64,5 @@ In the Sunday evening slot, read views, likes and comments of the last 21 videos
 - In this town, every house keeps one light on for a person who never lived there. Tonight all of them are switched off, one by one, toward your street.
 - In this town, the church bell rings once for each person asleep. The town has 212 people. Last night it rang 213 times.
 - In this town, every front door is painted on. People smile and say the real one is round the back. There is no back.
-- What if shadows came home later than we do? Yours gets in at midnight, wipes its feet, and is holding someone's hand.
 - What if everyone on Earth had the same dream? In it, a man reads out names. People whose name was read cannot remember the dream.
 - What if mirrors ran one minute late? Useful, until you see your room in one with the door already open.
