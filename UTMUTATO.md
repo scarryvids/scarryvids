@@ -38,6 +38,7 @@ The reference for quality and style is `studio/mintak/osztalykep` (use this as t
 - Fixed so far: the primary school with the class photo of 25 (Az osztálykép; Bence now lives in Dóri's place, Dóri is in the photo). The six-storey block with a seventh floor (A hetedik emelet; not published, so do not rely on it).
 - The fog (Ha nem köszönsz a ködnek, 2026-12-24): a tall, soft white figure with dark eyes; it greets back and walks people home. Also seen: the main street, the frozen lake with the warning sign, Olivér (yellow hat, green coat, house number 7) and his grandmother (red scarf).
 - Grandma's old house (Szenteste ne nézz az üres székre, 2026-12-24): Malom utca 3., empty for three years; Vili (curly hair, cream jumper, red coat, teal cap), the ghosts of grandma, grandpa and Ilka néni, a big oval mirror. Sample with older people, dining room, mirror and split screen: `studio/mintak/uresszek`.
+- Lámpás utca (Éjjel mindig égjen lámpa az ablakodban, 2026-12-24): five coloured houses, a board high above the roofs, the Tall One ("a Magas": pale oval face, round eyes, moth feelers, cloak like wings, drawn to light), Bálint (black spiky hair, teal jumper) and his sister Zoé (black bob, yellow jumper). Sample with rain, lightning, street, attic window and lantern: `studio/mintak/lampak`. A single raised finger on a long hand looks like a rude gesture: keep the fingers together.
 - Add each new place and lasting fact to this list in one line.
 
 ### Two channels - never mix them up
