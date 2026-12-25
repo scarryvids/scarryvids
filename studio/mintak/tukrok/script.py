@@ -1,0 +1,18 @@
+N=("imre",1.16,1);D=("imre",1.22,.87);Z=("imre",1.08,1.09);P=("anna",1.3,1);PT=("anna",1.1,1.03);W=("berta",1.25,1);OW=("berta",1.3,.93);OM=("imre",1.35,.82);K=("berta",1.1,1.04)
+L=[("a1",N,"Vasárnap minden tükröt letakarok."),
+("a2",N,"Aznap a tükörképek azt tesznek, amit akarnak."),
+("a3",N,"Egyet mégis szabadon hagytam. A kislányom miatt."),
+("a4",N,"Csak abban a tükörben láthatom."),
+("a5",N,"Ott volt! Integettem neki."),
+("a6",N,"De a férfi mellette nem integetett."),
+("ga",K,"Apa! A tükörképed magától mozog!"),
+("a7",N,"Igen. Én vagyok a tükörkép."),
+("a8",N,"Hat napig azt teszem, amit ő."),
+("a9",N,"Vasárnap szabad vagyok."),
+("b1",N,"Az apja rémülten letakarta a tükröt."),
+("b2",N,"De este valaki fölemelte a leplet."),
+("gb",K,"Te vagy a másik apukám?"),
+("b3",N,"Kinyújtottam a kezem."),
+("b4",N,"Hétfőn a tükörben ketten álltunk. Az üzletben csak ő."),
+("b5",N,"Most már ő látja csak a tükörben."),
+("b6",N,"Te visszaadnád?")]
