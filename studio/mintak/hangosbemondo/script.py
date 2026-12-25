@@ -1,0 +1,17 @@
+N=("imre",1.16,1);D=("imre",1.22,.87);Z=("imre",1.08,1.09);P=("anna",1.3,1);PT=("anna",1.1,1.03);W=("berta",1.25,1);OW=("berta",1.3,.93);OM=("imre",1.35,.82);K=("berta",1.1,1.04)
+L=[("a1",N,"Este tízkor bemondják, ki nem ért haza."),
+("a2",N,"Ilyenkor minden ablakban gyertyát gyújtanak érte."),
+("gs",PT,"Homályvár! Nem ért haza: Kelemen Áron."),
+("a3",N,"Az én nevem! Pedig otthon ültem."),
+("a4",N,"Anyám éjszakás volt. Ő is hallotta."),
+("a5",N,"Elindultam a toronyba, hogy kijavítsák."),
+("a6",N,"Az utcán már égtek a gyertyák. Értem."),
+("a7",N,"A toronyban egy sápadt lány ült a mikrofonnál."),
+("ae",N,"Tévedés! Én otthon voltam."),
+("ga",P,"Tudom. Mindenki otthon volt."),
+("gb",P,"Amíg el nem indult ide."),
+("a8",N,"A kezembe adta a listát, és végre hazament."),
+("a9",N,"Azóta én ülök itt. Anyám ablakában még ég a gyertya."),
+("b1",N,"Egyetlen név kell, és én is hazamehetek."),
+("b2",N,"Egy évig nem tettem meg."),
+("b3",N,"De mindjárt tíz óra. Otthon vagy?")]
