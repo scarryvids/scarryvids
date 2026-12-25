@@ -39,6 +39,8 @@ Compare with the last six rows of ANGOL_SZTORIK.md:
 4. `python3 aud.py`, `python3 an.py full`, then join: `ffmpeg -y -f concat -i l.txt -i a.wav -map 0:v -map 1:a -c:v copy -af "loudnorm=I=-14:TP=-1.2:LRA=11" -ar 48000 -c:a aac -b:a 192k -movflags +faststart Title.mp4`
 5. Check: 1080x1920, both streams equal in length, 16 frames of the finished file, and run the speech recogniser on the final sound: every line must be understood.
 
+- English sample with a dog (head, lying, sitting, growling), a folding poster, an armchair room, a hall and rain: `studio/mintak/kutya_en`.
+
 ## 5. Publish
 1. `bash studio/kozzetesz.sh FILE`, upload once as private through the "YouTube #2" connection (category 1, made for kids false, en, notify_subscribers false, 3-4 fitting hashtags with #shorts).
 2. Read the video back: right channel, processed, right length, no rejection. Then set that one video public with PUT videos?part=status (license youtube, embeddable true, publicStatsViewable true, selfDeclaredMadeForKids false) and read it back again.
@@ -49,7 +51,6 @@ Compare with the last six rows of ANGOL_SZTORIK.md:
 In the Sunday evening slot, read views, likes and comments of the last 21 videos. Write under "Tanulságok" in ANGOL_SZTORIK.md: which slot, format and length did best, and one thing to change. Follow the newest lesson. If the average drops for two weeks, tell the owner plainly and suggest fewer, longer stories.
 
 ## Idea bank (original; delete a line when it is used)
-- A lost-dog poster shows your dog, asleep on your feet right now. The small print: "If something that looks like him is already inside, don't let it sleep near you." Then something scratches at the front door, muddy, wearing his collar.
 - The weather app shows a forecast for your room: "2:10, footsteps, 80%." "Feels like: 2 people."
 - The tooth fairy leaves an itemised receipt. The last line is "Balance due", and the date is tonight.
 - The GPS says "Your destination has moved." Every turn, it is closer. "Your destination is behind you."
