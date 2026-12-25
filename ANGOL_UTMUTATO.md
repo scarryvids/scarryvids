@@ -6,6 +6,20 @@ Channel: scarryvideosEN, @scarryvideosen, UCXWGptf7keAtJdB-ZiARsiA. In Zapier it
 
 Owner's decisions (2026-12-23): three public videos a day, timed for viewers abroad; in the style of what is trending; never templated; the best stories possible; never the same stories as the Hungarian channel.
 
+## 0. The bar (owner, 2026-12-25: "stories I watch to the end even if I don't want to") - overrides anything softer below
+**First use the next script in ANGOL_TERV.md for this slot.** The five-ideas step is only for when it is empty.
+
+What the numbers say (retention of the snowman Short and of the Hungarian class photo): about a third of the watching audience leaves in the first 13 seconds, about 58% are left at half time, about 40% at the end. The curve goes flat only where a new fact changes the situation, and falls off a cliff on the closing question. So:
+1. **The first line is already the impossible fact**, told as a plain statement by somebody it happened to ("The insurance paid me for the fire. There was no fire."). No setting, no weather, no "in this town there is a rule" as a habit.
+2. **A question is always open.** Write under every line which question the viewer now has. Each answer must open a WORSE question. If two lines in a row leave the same question open, cut one.
+3. **The hero wants something and does the sensible thing**, and exactly that makes it worse. No one just watches things happen.
+4. **A clock, a count or a distance** that the viewer can follow (time, floor, number of people).
+5. **Turn at 25%, 50% and 75%**: the viewer's theory is wrong three times. At least once the scary one turns out to be the good one, or the other way round.
+6. **The last line is the twist itself**, at most 8 words, and nobody explains it. Cut to the end within 2 seconds; the question on screen appears over the last picture, never as a spoken extra.
+7. **One thing from daily life** (phone, car, key, speaker) that the viewer will look at differently tonight.
+8. **The retell test:** tell it to a friend in two sentences. If the friend does not say "wait, what?", throw it away.
+Worn out, do not use as the main twist for the next 20 videos: "you are the copy", "it now stands in front of the next house", "the message was from yourself", "they were dead all along" on its own, a rule that simply gets broken.
+
 ## Slots (America/New_York)
 | Slot | Out by about | Default mood |
 |---|---|---|
