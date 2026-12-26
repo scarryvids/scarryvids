@@ -32,7 +32,7 @@ The reference for quality and style is `studio/mintak/osztalykep` (use this as t
 
 ### A léc (the owner, 2026-12-25: "olyan legyen, hogy akkor is végignézem, ha nem akarom") - overrides anything softer
 - TERV.md holds finished scripts. Film those. New stories must reach the same level, written out in full before any drawing.
-- What the numbers say (retention of Az osztálykép and of the English snowman): about a third of the audience leaves in the first 13-15 seconds, about 60% are left at half time, 40-45% near the end. The curve is flat only where a new fact changes the situation, and it drops sharply on the closing question. So:
+- What the numbers say (retention of Az osztálykép and of the English snowman): of the audience at the very start, about 40% is gone after the first 13-20 seconds, about 55% at half time and about 70% at the end (audienceWatchRatio, replays included, only two videos). The curve is flat only where a new fact changes the situation, and it drops sharply on the closing question. So:
   1. The first line is already the impossible fact, said plainly, best in the first person ("Taxis vagyok. Tegnap éjjel beült egy férfi, és a saját címemet mondta be."). "Homályváron van egy szabály" openings at most once in six videos.
   2. A question is always open, and every answer opens a worse one. Write the open question next to each line; two lines with the same question means one is cut.
   3. The hero wants something, does the sensible or kind thing, and exactly that changes everything.

@@ -9,7 +9,7 @@ Owner's decisions (2026-12-23): three public videos a day, timed for viewers abr
 ## 0. The bar (owner, 2026-12-25: "stories I watch to the end even if I don't want to") - overrides anything softer below
 **First use the next script in ANGOL_TERV.md for this slot.** The five-ideas step is only for when it is empty.
 
-What the numbers say (retention of the snowman Short and of the Hungarian class photo): about a third of the watching audience leaves in the first 13 seconds, about 58% are left at half time, about 40% at the end. The curve goes flat only where a new fact changes the situation, and falls off a cliff on the closing question. So:
+What the numbers say (retention of the snowman Short and of the Hungarian class photo): of the audience at the very start, about 40% is gone after the first 13-20 seconds, about 55% at half time and about 70% at the end (audienceWatchRatio, replays included, only two videos). The curve goes flat only where a new fact changes the situation, and falls off a cliff on the closing question. So:
 1. **The first line is already the impossible fact**, told as a plain statement by somebody it happened to ("The insurance paid me for the fire. There was no fire."). No setting, no weather, no "in this town there is a rule" as a habit.
 2. **A question is always open.** Write under every line which question the viewer now has. Each answer must open a WORSE question. If two lines in a row leave the same question open, cut one.
 3. **The hero wants something and does the sensible thing**, and exactly that makes it worse. No one just watches things happen.
