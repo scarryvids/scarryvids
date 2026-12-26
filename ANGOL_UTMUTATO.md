@@ -53,6 +53,7 @@ Compare with the last six rows of ANGOL_SZTORIK.md:
 4. `python3 aud.py`, `python3 an.py full`, then join: `ffmpeg -y -f concat -i l.txt -i a.wav -map 0:v -map 1:a -c:v copy -af "loudnorm=I=-14:TP=-1.2:LRA=11" -ar 48000 -c:a aac -b:a 192k -movflags +faststart Title.mp4`
 5. Check: 1080x1920, both streams equal in length, 16 frames of the finished file, and run the speech recogniser on the final sound: every line must be understood.
 
+- Drawn, grown-up look in English (woman with a headset, attic, kitchen seen from above, coat, police at the house, phone; whispering and imitated voices): `studio/mintak/hivas_en`. Copy `studio/mintak/hosszu`, then film.py of `hangosbemondo`, then these files over it; `hangok_en.py` voices, `uj.py` shots, `aud_uj.py` sound (it needs v/ and a.wav is joined as in step 4).
 - English sample with a dog (head, lying, sitting, growling), a folding poster, an armchair room, a hall and rain: `studio/mintak/kutya_en`.
 
 ## 5. Publish

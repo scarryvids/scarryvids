@@ -2,25 +2,6 @@
 
 The owner said on 2026-12-25 that the stories on BOTH channels were not good enough, and asked for stories you watch to the end even if you do not want to. These scripts replace the "write five ideas" step for their slots. Film them as written; polish single words only if the voice stumbles. If a slot was missed, use its script in the next free slot. When none is left, write new ones that pass section 2 of ANGOL_UTMUTATO.md, at this level or better. Delete a script here once it is in ANGOL_SZTORIK.md.
 
-## 1. 12-25 evening · The Call Came From MY House 😨
-Format: dialogue, job on the night shift. Night, blue screens; the house only as the caller describes it, seen through the slats of an attic hatch.
-- DISPATCHER (n): I answer emergency calls. Tonight, one came from my own house.
-- CALLER, whispering: There's somebody in the kitchen.
-- n: I live alone.
-- n: Sir, where are you? — CALLER: In the attic.
-- n: What are you doing in that attic?
-- CALLER: I live here. Two years. She doesn't know. Please, she's a nice lady.
-- n: My hands went cold. Then who is in the kitchen?
-- CALLER: I don't know. It came in when she left for work.
-- CALLER: It's wearing her coat. It's sitting at her table. It keeps saying the same thing.
-- n: Saying what?
-- He held out the phone. And I heard my own voice: "Nine one one. What is your emergency?" (again, better) "Nine one one. What is your emergency?"
-- CALLER: It's getting better at it.
-- n: Get out of there. — CALLER: I can't. It stopped talking. (attic ladder creaks) It's looking up. (line dies)
-- n: At six, my shift ended. My phone lit up. Home.
-- HER OWN VOICE, warm: False alarm. It's just me. Come home.
-Why it holds: every answer opens a worse question; the stranger in the attic turns from the threat into the only one on her side. Nobody is shown hurt. End on her face lit by the phone, no explanation. On-screen: "Would you go home?"
-
 ## 2. 12-26 morning · I Walked 11,000 Steps Last Night. I Was ASLEEP.
 Format: app screen. Warm dawn colours against one cold night street.
 - My phone says I walked eleven thousand steps last night. I was asleep.
