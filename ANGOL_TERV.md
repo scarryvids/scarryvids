@@ -32,7 +32,7 @@ Format: app screen. Warm dawn colours against one cold night street.
 - Behind her, a little boy looked up and smiled. "Daddy?"
 - There were photos on the wall. Me, on every one. Eyes wide open, happy.
 - "He told us about you," she said softly. "You're the one who gets the days."
-- I ran home. I locked the door, and swallowed the key to the car... (film: he drops the key down a drain) I drank nine coffees. I would never sleep again.
+- I ran home, and locked every door. Nine coffees. I would never sleep again.
 - I only closed my eyes for a second.
 - When I opened them, my phone said: zero steps. (beat) And the date said March.
 - There was a note on my pillow, in my handwriting. "Thank you. It's my turn now."

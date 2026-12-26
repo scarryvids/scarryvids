@@ -30,6 +30,19 @@ The reference for quality and style is `studio/mintak/osztalykep` (use this as t
 - Sundays (Europe/Budapest), 20:00 run only: read views, likes and comments of all videos on the channel, and add a 3-line plain summary to the message: best story, weakest story, one thing to change, and which slot works best. Ask the owner for a screenshot of the viewed/swiped figure.
 - Voices: Supertonic 3 (OpenRAIL-M licence: commercial use of the output is allowed, but the viewer must be told that it is machine generated; that is why the description line is required).
 
+### A léc (the owner, 2026-12-25: "olyan legyen, hogy akkor is végignézem, ha nem akarom") - overrides anything softer
+- TERV.md holds finished scripts. Film those. New stories must reach the same level, written out in full before any drawing.
+- What the numbers say (retention of Az osztálykép and of the English snowman): about a third of the audience leaves in the first 13-15 seconds, about 60% are left at half time, 40-45% near the end. The curve is flat only where a new fact changes the situation, and it drops sharply on the closing question. So:
+  1. The first line is already the impossible fact, said plainly, best in the first person ("Taxis vagyok. Tegnap éjjel beült egy férfi, és a saját címemet mondta be."). "Homályváron van egy szabály" openings at most once in six videos.
+  2. A question is always open, and every answer opens a worse one. Write the open question next to each line; two lines with the same question means one is cut.
+  3. The hero wants something, does the sensible or kind thing, and exactly that changes everything.
+  4. A number, clock or distance the viewer can follow.
+  5. The viewer's theory is proved wrong at 25%, 50% and 75%.
+  6. The last spoken line is the twist, at most 8 words, unexplained. The question to the viewer is on screen over the last picture, not an extra spoken line; stop within 2 seconds. This replaces the older rule about the spoken question at the end.
+  7. Real feeling: at least two of the three videos of a day must also move the viewer (pity, relief, longing), not only frighten.
+  8. Retell test: two sentences to a friend. If the answer is not "várj, mi?", write another one.
+- Worn out, not as the main twist for the next 20 videos: hasonmás or helycsere on its own, the monster now visits the viewer, a mirror self, a rule that simply gets broken.
+
 ### Homályvár (the shared town, the owner's decision)
 - Every cartoon (08:00) story takes place in Homályvár; the drawn 17:00 and 20:00 stories may, but need not.
 - It is an invented small Hungarian town that is always a little foggy. Name it once, in speech or on a sign. The place inside the town is new every time.
@@ -59,7 +72,7 @@ The reference for quality and style is `studio/mintak/osztalykep` (use this as t
   4. The twist cannot be guessed at half time, but two clues planted earlier make it fair.
   5. The last 10 s hold the strongest picture and give a new meaning to the first line.
   6. There is one moment of real feeling, not only a scare.
-  7. It ends with a question people want to answer in a comment.
+  7. It ends with an on-screen question people want to answer in a comment (see "A léc", point 6).
 - If no planned idea passes, invent five others, compare them on these points, and take the best.
 - Read SZTORIK.md and ANGOL_SZTORIK.md (the English channel; its stories must not be repeated here either). Never repeat a premise, twist, monster type or main location from there.
 - Structure: a hook in the first sentence, one simple eerie rule or anomaly, 3-4 steps that each get closer, a twist that turns the opening around, and a last image or question aimed at the viewer.
