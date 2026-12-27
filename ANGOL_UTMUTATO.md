@@ -54,6 +54,7 @@ Compare with the last six rows of ANGOL_SZTORIK.md:
 5. Check: 1080x1920, both streams equal in length, 16 frames of the finished file, and run the speech recogniser on the final sound: every line must be understood.
 
 - Drawn, grown-up look in English (woman with a headset, attic, kitchen seen from above, coat, police at the house, phone; whispering and imitated voices): `studio/mintak/hivas_en`. Copy `studio/mintak/hosszu`, then film.py of `hangosbemondo`, then these files over it; `hangok_en.py` voices, `uj.py` shots, `aud_uj.py` sound (it needs v/ and a.wav is joined as in step 4).
+- Newest drawn English sample, complete in itself apart from `hosszu` and `tukrok/uj.py` (copied as tuk.py): `studio/mintak/lepesek_en`: hand holding a phone with any screen (`handph`), step counter, map route, bedroom night camera, yellow house in snow, `boy()`, photo wall, door locks, mugs, closing eyelids, note on a pillow. `lines.py` = voice lines. The voice skips "opened" and "gets": use other words.
 - English sample with a dog (head, lying, sitting, growling), a folding poster, an armchair room, a hall and rain: `studio/mintak/kutya_en`.
 
 ## 5. Publish

@@ -1,0 +1,15 @@
+N=(14,.95,1);H=(14,.86,.95);WO=(3,.9,1);BO=(2,.95,1.24)
+L=[("a1",N,"My phone says I walked eleven thousand steps last night."),("a2",N,"I was asleep."),
+("a3",N,"The night before, the same."),("a4",N,"And every night, the same route. To one house."),
+("a5",N,"So I set up a camera."),("a6",N,"At midnight, I sat up."),("a7",N,"I got dressed."),
+("a8",N,"Then I leaned into the lens, and whispered:"),("he1",H,"He's checking now."),
+("b1",N,"In the morning, I followed the map."),("b2",N,"A yellow house. A woman answered the door."),
+("wo1",WO,"You're early."),("wo2",WO,"You never come in the daytime."),
+("b3",N,"Behind her, a little boy looked up, and smiled."),("bo1",BO,"Daddy?"),
+("b4",N,"There were photos on the wall."),("b5",N,"I was in all of them. Eyes wide open. Happy."),
+("wo3",WO,"He told us about you."),("wo4",WO,"You get the days. He only has the nights."),
+("c1",N,"I ran home, and locked every door."),("c2",N,"Nine coffees. I would never sleep again."),
+("c3",N,"I only closed my eyes for a second."),
+("c4",N,"When I woke up, my phone said: zero steps."),("c5",N,"And the date said March."),
+("c6",N,"There was a note on my pillow. In my handwriting."),
+("he2",H,"Thank you. It's my turn now.")]

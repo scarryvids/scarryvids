@@ -2,23 +2,6 @@
 
 The owner said on 2026-12-25 that the stories on BOTH channels were not good enough, and asked for stories you watch to the end even if you do not want to. These scripts replace the "write five ideas" step for their slots. Film them as written; polish single words only if the voice stumbles. If a slot was missed, use its script in the next free slot. When none is left, write new ones that pass section 2 of ANGOL_UTMUTATO.md, at this level or better. Delete a script here once it is in ANGOL_SZTORIK.md.
 
-## 2. 12-26 morning · I Walked 11,000 Steps Last Night. I Was ASLEEP.
-Format: app screen. Warm dawn colours against one cold night street.
-- My phone says I walked eleven thousand steps last night. I was asleep.
-- The night before, the same. And every night, the same route. To one house.
-- So I set up a camera. At midnight, I sat up. I got dressed.
-- Then I leaned into the lens and whispered: "He's checking now."
-- In the morning, I followed the map. A yellow house. A woman opened the door.
-- "You're early," she said. "You never come in the daytime."
-- Behind her, a little boy looked up and smiled. "Daddy?"
-- There were photos on the wall. Me, on every one. Eyes wide open, happy.
-- "He told us about you," she said softly. "You're the one who gets the days."
-- I ran home, and locked every door. Nine coffees. I would never sleep again.
-- I only closed my eyes for a second.
-- When I opened them, my phone said: zero steps. (beat) And the date said March.
-- There was a note on my pillow, in my handwriting. "Thank you. It's my turn now."
-Clue to plant: a calendar page in the first shot shows December. On-screen: "Check your steps from last night."
-
 ## 3. 12-26 evening · We Were FIVE in the Cave. Something Said SIX.
 Format: countdown / count-off. Pitch black, only helmet lamps; every voice different, narrator is a young man.
 - There are five of us in the cave. Every ten minutes, we count.
