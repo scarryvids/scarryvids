@@ -1,6 +1,6 @@
 # Scaryvids: how each video is made
 
-**Three videos a day (the owner's decision, 2026-12-23): public at 08:00, 17:00 and 20:00 Europe/Budapest.** Each run makes one, for the next slot. Upload it privately as soon as it is ready, check it, wait for the slot, then make it public. If it is ready late, publish it at once; never before its slot. Quality comes before the count: if a video is not good enough, leave it private and say so.
+**Two videos a day (the owner's decision, 2026-12-27, because three used up his weekly limit): public at 08:00 and 20:00 Europe/Budapest. The 17:00 slot no longer exists; wherever this guide still mentions 17:00 or three a day, two a day applies.** Each run makes one, for the next slot. Upload it privately as soon as it is ready, check it, wait for the slot, then make it public. If it is ready late, publish it at once; never before its slot. Quality comes before the count: if a video is not good enough, leave it private and say so.
 
 **Every video is a YouTube Short:** vertical 9:16 (1080x1920) and always under 3 minutes, with #shorts in the description. Keep faces and subtitles out of the bottom 350 px and the right 120 px where possible, because the Shorts buttons cover them.
 
@@ -8,7 +8,6 @@
 | Slot | Look | Length | Content |
 |---|---|---|---|
 | 08:00 | Homályvár cartoon (`studio/mintak/osztalykep`) | 70-95 s | as in the growth rules below |
-| 17:00 | drawn, real-looking people (`studio/mintak/hosszu`) | 25-45 s | one complete, more grown-up scary story |
 | 20:00 | drawn, real-looking people (`studio/mintak/hosszu`) | 25-55 s | a teaser for a long video, or a complete story (section 4) |
 
 **Voice (the owner rejected the old narrator and chose this one):** the narrator is ALWAYS Supertonic 3 voice 9 (`studio/hang.py`). Do not use the old Piper voices. In every description write: "A narráció gépi hanggal (Supertonic 3), az animáció mesterséges intelligencia segítségével készült."
@@ -25,7 +24,7 @@ The reference for quality and style is `studio/mintak/osztalykep` (use this as t
 - So: the FIRST spoken line states the strange rule of Homályvár, and the title is that rule or a warning in plain words (up to 60 characters, at most one emoji), e.g. "Ne nézz az üres székre 😨", then " #shorts".
 - Aim for 70-95 s. The first frame already shows the anomaly (no title card); the first spoken line has at most 8 words.
 - Something new happens about every 10 s. The ending leads back to the opening, so a replay makes sense.
-- Last image: a question to the viewer plus the on-screen text "Iratkozz fel, naponta három új történet!" It must be readable and stay inside the safe area.
+- Last image: a question to the viewer plus the on-screen text "Iratkozz fel, naponta két új történet!" It must be readable and stay inside the safe area.
 - Do not use the same structure or type of ending as the previous video (YouTube does not pay for templated content). Use the owner's own ideas first when there are any.
 - Sundays (Europe/Budapest), 20:00 run only: read views, likes and comments of all videos on the channel, and add a 3-line plain summary to the message: best story, weakest story, one thing to change, and which slot works best. Ask the owner for a screenshot of the viewed/swiped figure.
 - Voices: Supertonic 3 (OpenRAIL-M licence: commercial use of the output is allowed, but the viewer must be told that it is machine generated; that is why the description line is required).
@@ -39,7 +38,7 @@ The reference for quality and style is `studio/mintak/osztalykep` (use this as t
   4. A number, clock or distance the viewer can follow.
   5. The viewer's theory is proved wrong at 25%, 50% and 75%.
   6. The last spoken line is the twist, at most 8 words, unexplained. The question to the viewer is on screen over the last picture, not an extra spoken line; stop within 2 seconds. This replaces the older rule about the spoken question at the end.
-  7. Real feeling: at least two of the three videos of a day must also move the viewer (pity, relief, longing), not only frighten.
+  7. Real feeling: at least one of the two videos of a day must also move the viewer (pity, relief, longing), not only frighten.
   8. Retell test: two sentences to a friend. If the answer is not "várj, mi?", write another one.
 - Worn out, not as the main twist for the next 20 videos: hasonmás or helycsere on its own, the monster now visits the viewer, a mirror self, a rule that simply gets broken.
 

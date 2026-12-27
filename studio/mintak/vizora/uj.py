@@ -247,7 +247,7 @@ def S_end(c,t,u,d):
     k='b7';a=ss(t,EN[k]+.05,EN[k]+.3);cam(c,1.02+.035*u,960,480);c.rectangle(0,0,W,H);bgp(c,'pit',4)
     el(c,960,170,300,250);line(c,40,'16241f');el(c,960,170,290,240);c.save();c.clip();vg(c,600,-80,720,560,[(0,'f6f4c0'),(1,'a8cc90')]);act(c,{**NEI,'skin':('b8a894','8a7a70','5c504c')},960,190,.66,t,look=(0,.8),smile=1.6,bl=0,lid=.08,rim='fff6c0');glass_(c,1125,290,.42,.92);grip(c,NEI,1127,318,.44,-1);c.restore();el(c,960,170,290,240);line(c,9,INK)
     c.rectangle(0,692,W,400);fill(c,'39584a',1,8);c.rectangle(0,692,W,20);fill(c,'5c8a5c');torch(c,960,620,520,.75);h=lerp(.35,1,ss(u,.1,d-1.2));glass_(c,960,570,1.3,0,h,t);vig(c,.6)
-    c.save();c.identity_matrix();c.rectangle(0,1270,OW,320);fill(c,'06120f',.72*a);txt(c,'TE ITTÁL MA',540,1372,92,'ffffff',a=a);txt(c,'CSAPVIZET?',540,1470,92,'8af09a',a=a);txt(c,'Iratkozz fel, naponta három új történet!',540,1554,45,'ffffff',a=a);c.restore()
+    c.save();c.identity_matrix();c.rectangle(0,1270,OW,320);fill(c,'06120f',.72*a);txt(c,'TE ITTÁL MA',540,1372,92,'ffffff',a=a);txt(c,'CSAPVIZET?',540,1470,92,'8af09a',a=a);txt(c,'Iratkozz fel, naponta két új történet!',540,1554,45,'ffffff',a=a);c.restore()
 for k,v in list(globals().items()):
     if callable(v) and k not in('main','B') and k not in ('OW',):M.__dict__[k]=v
 M.COL['gw']=(1,.85,.55);M.COL['gk']=M.COL['gl']=M.COL['gm']=(.75,.78,1)

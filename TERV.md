@@ -1,8 +1,10 @@
-# Történetterv: 2026. december 28-tól január 3-ig, napi három rész
+# Történetterv: 2026. december 28-tól január 3-ig, napi két rész
 
-Three slots a day (Europe/Budapest): 08:00 cartoon in Homályvár (70-95 s), 17:00 drawn look (25-45 s), 20:00 drawn look (25-55 s; a teaser comes first when a long video is public). Written on Sunday 2026-12-27 as full scripts that must pass "A léc" in UTMUTATO.md. Film them as written; change only words the voice stumbles over, and cut lines if the slot's length is exceeded. Ideas the owner sends come first.
+Two slots a day (Europe/Budapest; the owner's decision, 2026-12-27, three before): 08:00 cartoon in Homályvár (70-95 s), 20:00 drawn look (25-55 s; a teaser comes first when a long video is public). Written on Sunday 2026-12-27 as full scripts that must pass "A léc" in UTMUTATO.md. Film them as written; change only words the voice stumbles over, and cut lines if the slot's length is exceeded. Ideas the owner sends come first.
 
 Five scripts of 12-26 and 12-27 were never filmed (no run uploaded anything between 12-25 20:00 and 12-27 20:00). They are finished and good, so they are the first ones here with new dates.
+
+The seven former 17:00 scripts are now the 20:00 stories of 01-04 to 01-10. The 08:00 stories of that week are still to be written (Sunday 01-03, 20:00 run).
 
 ## Mit mutatnak a számok (2026-12-27)
 - Hungarian, last 30 days, search by views: "Városunkban, aki nem zuhanyzik…" 344 000 (1:57), "Soha ne kövesd a piros lábnyomot" 185 000 (1:36), "A kút megmutatja, mi vár rád" 137 000 (2:02). "Something in my flat" first-person stories at the same time: 170-660. Abroad: one strange village rule 3.4 million (1:34), "mother at the window and mother beside me" 2.7 million (0:41), a well you must not light into 1.9 million, a driverless ambulance 2.2 million. The pattern again: ONE concrete thing everybody knows (shower, footprint, well, slide) becomes forbidden.
@@ -29,24 +31,6 @@ Rajzfilm, homályvári állomás, talált tárgyak pultja, meleg barna és mohaz
 - „Akkor magát is visszük.” És Lili aláírta. Hármójuk nevét.
 - Azóta üres az állomás. Csak a csengő szól néha. És egy kéz kitesz egy táblát: „Mindjárt jövök.”
 Nyom: az elején három fogkefe és egy üres kampó, a végén négy és egy öreg kalap a fogason. Félelem, sírás, megkönnyebbülés, borzongás, ebben a sorrendben. A végén felirat: „Te kit felejtettél el?”
-
-## 12-28 17:00 · Az utas a SAJÁT címemet mondta be
-Rajzolt stílus, éjszakai taxi, eső, borostyán és sötétkék. Taxis (35), utas (45, őszülő).
-- Taxis vagyok. Tegnap éjjel beült egy férfi, és a saját címemet mondta be.
-- Nyár utca nyolc. Ott lakom. A feleségem meg a négyéves fiam már aludt.
-- „Kihez megy?” „Haza” – mondta.
-- Megmarkoltam a kormányt. A tükörből néztem. Ő is engem nézett. És sírt.
-- „Miért sír?”
-- „Az apám is taxis volt. Egyszer éjjel nem ért haza.”
-- „Hogy hívták?” Kimondta a nevemet.
-- Fékeztem. A kezében egy gyerekrajz volt. Sárga autó. A fiam ma reggel rajzolta nekem.
-- „Negyven éve minden évben beülök magához” – mondta. „Mindig megkérdezi, kihez megyek. És a hídnál mindig eltűnik.”
-- Előttünk volt a híd.
-- „Ma ne arra menjen, apa.”
-- Balra fordultam.
-- A Nyár utcában égett a lámpa. Az ajtóban egy idős asszony állt. És megismert.
-- „Megjöttél” – mondta. „Kihűlt a vacsora.”
-Az utas kora: ha a fiú akkor négyéves volt, most 44. Nyom: az utas telefonja világít, a taxisé régi, gombos rádió; az utcán új autók. Balesetet ne mutass és ne mondj ki. Felirat: „Kit vinnél haza még egyszer?”
 
 ## 12-28 20:00 · „NE FORDULJ MEG” – jelelte a szemközti ablakból
 Rajzolt stílus, két ablak egymással szemben, hideg kék és egyetlen sárga lámpa. Nóra (28), siket; a barátnője, Emma (rövid szőke haj, piros pulóver). A narrátor Nóra gondolatait mondja, a jelelést felirat mutatja. Hang nélküli világ: a zene tompa, mintha víz alól szólna.
@@ -84,23 +68,6 @@ Rajzfilm, gyerekszoba éjjel, lila és mézsárga. Luca (9), a szörny: nagy, bo
 - Luca azóta nem fél attól, ami az ágya alatt van.
 - Csak attól, ami fel akar jönni.
 Nyom: a dal három hangja már az első másodpercben szól, aztán elhallgat. A „hideg” csak kéz, mosoly és túl sok ujj, soha nem látszik egészben. Felirat: „Nálad ki dúdol?”
-
-## 12-29 17:00 · Egy néni minden este felhívott. TOMINAK szólított
-Rajzolt stílus, konyha és villamosmegálló, telefonfény. Szomorú és meleg.
-- Egy néni minden este hétkor felhívott. Tominak szólított. Én nem vagyok Tomi.
-- Először letettem. Aztán megsajnáltam. „Igen, mama. Ettem, mama.”
-- Egy évig ment így. Hét óra, csörgés. „Vegyél sapkát, kisfiam.”
-- Tegnap délben hívott. Soha nem szokott délben.
-- „Ma ne szállj villamosra, Tomi. Ígérd meg.”
-- Megígértem. Gyalog mentem haza.
-- Este a hírekben a megállót mutatták. Leszakadt a teteje. Csodával határos, hogy senki sem állt alatta.
-- Mindennap ott állok. Hétkor.
-- Visszahívtam. Egy idősotthon vette fel. „Marika néni? Ő évek óta nem beszél.”
-- „Csak ül az ablaknál, egy játék telefonnal.”
-- Bementem hozzá. A telefonnak nem volt zsinórja.
-- Fölnézett rám, és megigazította a sapkámat.
-- „Na látod, Tomi. Most végre hallgattál rám.”
-A „most végre” mondja ki egyetlen szóval, mi történt egyszer régen; többet ne magyarázz. Nyom: a falon egy fiú régi képe ugyanabban a megállóban. Felirat: „Hívd fel ma.”
 
 ## 12-29 20:00 · Egyedül van a liftben. A kijelző NÉGYET mutat
 Rajzolt stílus, liftügyelet éjjel, piros számok a sötétben, a lift belseje csak kameraképen. Ügyeletes nő (40), férfi hang (30). A kilók nagy számként a képen.
@@ -140,23 +107,6 @@ Rajzfilm, gyerekszoba és konyha, őszi narancs és papírfehér, a kitörölt d
 - A konyhakövön pedig egy sáros mancsnyom volt. Még nedves.
 Nyom: az első képen a radír mellett egy szőrszál. A morzsakupac soha nem ijesztő, inkább meghat. Ez a hét legszelídebb darabja: félelem, üresség, sírás, nevetés. Felirat: „Kit nem radíroznál ki soha?”
 
-## 12-30 17:00 · A 112-es kabátért HARMINC ÉVE nem jött senki
-Rajzolt stílus, színházi ruhatár, bordó, arany, meleg lámpák. Ruhatárosnő (50), öregúr (80).
-- Ruhatáros vagyok. A száztizenkettes kabátért harminc éve nem jött senki.
-- És a zsebe minden este meleg.
-- Egyszer fölpróbáltam. Belenyúltam a zsebébe. És valaki megfogta a kezem.
-- Nem szorította. Csak fogta. Mint aki vár.
-- Többet nem mertem hozzányúlni. De kidobni sem.
-- Tegnap az előadás után egy öregúr állt a pultnál. A tenyerén egy kopott szám. Száztizenkettő.
-- „Tudom, hogy késtem” – mondta.
-- Odaadtam neki a kabátot. Nem vette föl. Csak belenyúlt a zsebébe.
-- Lehunyta a szemét. „Mindig fázott a keze előadás után.”
-- Sokáig álltak így. Mondom: álltak.
-- „Vigye haza” – mondtam. Megrázta a fejét. „Ő imádja ezt a helyet.”
-- Ma este két kabát lóg a száztizenkettesen.
-- Egymás zsebében az ujjuk.
-Nyom: az üres számtábla az első képen, két akasztó egy számon. Az öregúr sorsát ne mondd ki. Felirat: „Kinek a kezét fognád még?”
-
 ## 12-30 20:00 · A lakás ÜRES volt. A kislány heten számolta őket
 Rajzolt stílus, üres fehér lakás nappal, amitől rosszabb. A leírt alakokat soha ne mutasd tisztán: árnyék a falon, huzat, lábnyom a porban.
 - Ingatlanos vagyok. Az üres lakásban a kislány megkérdezte: „És ők is maradnak?”
@@ -193,23 +143,6 @@ Rajzfilm, homályvári kertes ház téli reggel, mentazöld és kék, a macska f
 - Az ajtó kinyílt. A küszöbön Zokni ült. Szájában az utolsó kulcs.
 - És egy nagyon hosszú, üres kesztyű.
 Nyom: a fészer ablakában már az elején pislákol valami; a kulcsokon friss reszelék. Az alaknak csak a keze látszik. Felirat: „A te macskád mit őriz éjjel?”
-
-## 12-31 17:00 · Szilveszterkor az utolsó vonat TAVALY áll meg
-Rajzolt stílus, éjszakai vonat, hó, zöld bársonyülések, arany lámpák. Kalauz (45), fiatal nő, az apa (70, termosszal).
-- Kalauz vagyok. Szilveszterkor az utolsó vonat egy évvel korábban áll meg.
-- Egyetlen percre. Aki leszáll, elmondhatja, amit tavaly nem mondott el.
-- Egy fiú a nagyanyját ölelte meg. Egy asszony csak ennyit kért: „Ne haragudj.”
-- Aztán mindenki visszaszáll. Ez a szabály. Aki lemarad, ott marad.
-- Tizenkét éve kezelem a jegyeket. Én sosem szálltam le.
-- „És maga kihez menne?” – kérdezte egy lány.
-- Kinéztem. A peronon apám állt. A régi kabátjában. Két pohárral.
-- Tavaly nem értem rá. Azt mondtam: majd jövőre.
-- Leszálltam. „Hideg van, kisfiam” – mondta. „Töltsek?”
-- Mögöttem sípolt a vonat. Ötven másodperc. Negyven.
-- Hátranéztem. Aztán odaadtam a sapkámat a lánynak.
-- „A jegyeket, kérem” – hallottam még messziről.
-- Apám kinyitotta a termoszt.
-Nyom: a kalauz táskájában az elején egy fel nem hívott név a telefonon: „Apa”. A lány a végén a sapkában áll az ablakban. Felirat: „Kihez szállnál le?”
 
 ## 12-31 20:00 · A visszaszámlálás nem állt meg NULLÁNÁL
 Rajzolt stílus, főtér, tűzijáték, hideg lila és arany. Dani (19), farmerdzseki, piros sál; barátnője, Lili (barna kontyban, fehér kabát). Az első mondat a „Tíz!” legyen, így a vége pontosan az elejébe fut.
@@ -249,24 +182,6 @@ Rajzfilm, homályvári papírbolt és pince, rózsaszín hajnal és tintakék. N
 - Száz év után végre öregszik.
 Nyom: a néni arca az első pincei képen feltűnően fiatal az ősz hajához; a kezén nincs ránc. Felirat: „A te napod megvan?”
 
-## 01-01 17:00 · Újév reggel elsöpröm, amit MEGFOGADTAK
-Rajzolt stílus, üres főutca konfettivel, szürkéskék hajnal, egy narancs mellény. Utcaseprő (55), a lánya (30).
-- Utcaseprő vagyok. Újév reggel elsöpröm, amit az emberek megfogadtak.
-- Ott hever az utcán, apró papírokon. Leszokom. Lefogyok. Szólok neki.
-- Amit elsöprök, azt délre elfelejtik. Ez a munkám.
-- Sosem olvasom el őket. Ma reggel egy a cipőmre tapadt.
-- Megismertem az írást. „Idén megbocsátok apának.”
-- Nyolc éve nem beszéltünk.
-- Föltámadt a szél, és kikapta a kezemből.
-- Futottam utána. Az én koromban. A seprű ott maradt a hóban.
-- A csatornarácsnál értem el. Az utolsó pillanatban.
-- Megfordítottam. A hátulján másik írás volt. Kifakult. Az enyém.
-- „Idén felhívom.” Nyolc évvel ezelőttről.
-- Akkor valaki elsöpörte.
-- Délben megszólalt a csengő.
-- Az utca még tele volt papírral.
-Nyom: a seprűje nyelén nyolc rovás; az első képen egy másik seprű is áll a falnál. Az ajtóban csak a lány csizmája és egy bögre gőze látszik. Felirat: „Mit fogadtál meg, ami még megvan?”
-
 ## 01-01 20:00 · Egy lábnyomsor vezetett KIFELÉ a házamból
 Rajzolt stílus, magányos ház, friss hó, vakító fehér nappal, amelyből lassan szürkület lesz. Férfi (35), bozontos szakáll, sötétzöld kabát. Kevés zene, a hó ropogása viszi.
 - Egyedül élek. Újév reggel friss lábnyomok vezettek kifelé a házamból.
@@ -304,24 +219,6 @@ Rajzfilm, homályvári lakás és iskola, vaníliasárga és levendula. Dorka (1
 - „Csak így hallom, amikor jó éjszakát kíván.”
 - Azóta Dorka hangosabban beszél papához. Hogy ne kelljen kivennie.
 Nyom: papa az elején mosolyog a csöndben, és bólogat valakinek; a fotel mellett két bögre. Felirat: „Mit nem mondtál még ki?”
-
-## 01-02 17:00 · Egy kisfiú minden nap visszatekerteti velem a TEGNAPOT
-Rajzolt stílus, órásműhely, réz és meleg barna, kint mindig ugyanaz az eső. Órás (60), kisfiú (rajzban a `kid()` alak, sárga esőkabát).
-- Órás vagyok. Egy kisfiú azt kérte, tekerjem vissza az apja óráját tegnapig.
-- Mosolyogtam. Visszatekertem. „Köszönöm!” – mondta, és kiszaladt az esőbe.
-- Másnap megint jött. „Tegnapig, kérem.” Megint esett.
-- Harmadnap is. Ugyanaz a villamos csöngetett. Ugyanaz az esernyő fordult ki.
-- Ránéztem a naptárra. Kedd. Kinéztem a falra. A ceruzavonásaim. Negyvenegy kedd.
-- „Kisfiam… mi lesz szerdán?”
-- Nem válaszolt. Csak szorította az órát. „Ma még itthon van” – suttogta. „Ma még mesél.”
-- Az egész város állt egy kedden, mert egy kisfiú nem tudott elköszönni.
-- Leültem mellé. „Tudod, mit csinál az óra, ha elengeded?”
-- Megrázta a fejét. „Tovább jár. Hallod? Belül ott marad.”
-- A füléhez tettem. Sokáig hallgatta.
-- Aznap nem kérte, hogy tekerjem vissza.
-- Reggel elállt az eső.
-- Végre szerda lett.
-Nyom: az első képen a falon ceruzavonások; az órán gravírozás: „Bendének, apa”. Betegséget, halált ne mondj ki. Felirat: „Melyik napot élnéd át újra?”
 
 ## 01-02 20:00 · Fölfelé 87 kiló voltam. LEFELÉ nulla
 Rajzolt stílus, sípálya éjjel, kék hó, piros kijelző, köd a csúcson. Síliftes (38), narancs kabát, sísapka. A számok nagyban a képen.
@@ -361,24 +258,6 @@ Rajzfilm, homályvári iskola (nem az Osztálykép terme: kémiaterem és udvar)
 - „Blanka… te hogy csinálod ilyen jól?”
 Nyom: az osztály az első jelenettől túl egyszerre mozdul, a háttérben valaki villával issza a kakaót. A közönség nevessen, aztán fagyjon meg. Felirat: „Számold meg, ki pislog melletted!”
 
-## 01-03 17:00 · A hatos szobában MINDENKI meggyógyul. Senki sem akar ott aludni
-Rajzolt stílus, kórházi folyosó éjjel, halvány türkiz, egy borostyán lámpa. Éjszakás nővér (30), idős beteg férfi, a másik nővér csak halvány alak, régi fityulában.
-- Éjszakás nővér vagyok. A hatos szobában mindenki meggyógyul. Mégsem akar ott aludni senki.
-- „Valaki egész éjjel számol” – mondják. „A fülembe.”
-- Egy bácsi könyörgött, vigyem át máshová. Megígértem neki, hogy ott maradok vele.
-- Éjfélkor hallottam meg. „Egy. Kettő. Három.” Az ágy fölött.
-- Akkor vettem észre, mit számol. A bácsi lélegzetét.
-- Hajnali háromkor lecsukódott a szemem. Csak egy percre.
-- „Harmincegy. Harminckettő.” Csend.
-- Valami hideg megszorította a vállam. „Ébredj! Kihagyott egyet!”
-- Megnyomtam a csengőt. Futottak az orvosok. Időben.
-- Reggel a bácsi kért egy kávét.
-- A raktárban találtam egy régi fényképet. Fiatal nővér, hatos szoba. A hátulján ennyi:
-- „Elaludtam. Bocsáss meg.”
-- Este odatettem az ágyhoz egy második széket.
-- „Pihenj egy kicsit” – mondtam. „Most én számolok.”
-Nyom: az elején a hatos szobában van egy üres szék, amelyet reggel mindig az ágy mellett találnak. Beavatkozást, sebet ne mutass. Felirat: „Köszönd meg egy éjszakásnak!”
-
 ## 01-03 20:00 · Három tanú, három ARC. Mindhárman mögém néztek
 Rajzolt stílus, rendőrségi rajzszoba, ceruzaszürke, papírfehér és egyetlen zöld lámpa. Fantomképrajzoló (42), kócos, tintás kéz; három tanú: diáklány, pék, idős tanárnő.
 - Fantomképeket rajzolok a rendőrségen. Három tanú ült le elém. Ugyanazt a férfit látták.
@@ -395,6 +274,129 @@ Rajzolt stílus, rendőrségi rajzszoba, ceruzaszürke, papírfehér és egyetle
 - Nem emlékeztek.
 - (suttogva) Végig mögém néztek.
 Nyom: mindhárom tanú tekintete ugyanarra a pontra megy, a néző válla fölé; a szék támláján az első képen is két sötét folt van. A férfit csak a rajzon mutasd, élőben soha. Vége: a kezében tartott lapon a ceruzavonal magától még egy vonást húz. Felirat: „Ki áll most mögötted?”
+
+## 01-04 20:00 · Az utas a SAJÁT címemet mondta be
+Rajzolt stílus, éjszakai taxi, eső, borostyán és sötétkék. Taxis (35), utas (45, őszülő).
+- Taxis vagyok. Tegnap éjjel beült egy férfi, és a saját címemet mondta be.
+- Nyár utca nyolc. Ott lakom. A feleségem meg a négyéves fiam már aludt.
+- „Kihez megy?” „Haza” – mondta.
+- Megmarkoltam a kormányt. A tükörből néztem. Ő is engem nézett. És sírt.
+- „Miért sír?”
+- „Az apám is taxis volt. Egyszer éjjel nem ért haza.”
+- „Hogy hívták?” Kimondta a nevemet.
+- Fékeztem. A kezében egy gyerekrajz volt. Sárga autó. A fiam ma reggel rajzolta nekem.
+- „Negyven éve minden évben beülök magához” – mondta. „Mindig megkérdezi, kihez megyek. És a hídnál mindig eltűnik.”
+- Előttünk volt a híd.
+- „Ma ne arra menjen, apa.”
+- Balra fordultam.
+- A Nyár utcában égett a lámpa. Az ajtóban egy idős asszony állt. És megismert.
+- „Megjöttél” – mondta. „Kihűlt a vacsora.”
+Az utas kora: ha a fiú akkor négyéves volt, most 44. Nyom: az utas telefonja világít, a taxisé régi, gombos rádió; az utcán új autók. Balesetet ne mutass és ne mondj ki. Felirat: „Kit vinnél haza még egyszer?”
+
+## 01-05 20:00 · Egy néni minden este felhívott. TOMINAK szólított
+Rajzolt stílus, konyha és villamosmegálló, telefonfény. Szomorú és meleg.
+- Egy néni minden este hétkor felhívott. Tominak szólított. Én nem vagyok Tomi.
+- Először letettem. Aztán megsajnáltam. „Igen, mama. Ettem, mama.”
+- Egy évig ment így. Hét óra, csörgés. „Vegyél sapkát, kisfiam.”
+- Tegnap délben hívott. Soha nem szokott délben.
+- „Ma ne szállj villamosra, Tomi. Ígérd meg.”
+- Megígértem. Gyalog mentem haza.
+- Este a hírekben a megállót mutatták. Leszakadt a teteje. Csodával határos, hogy senki sem állt alatta.
+- Mindennap ott állok. Hétkor.
+- Visszahívtam. Egy idősotthon vette fel. „Marika néni? Ő évek óta nem beszél.”
+- „Csak ül az ablaknál, egy játék telefonnal.”
+- Bementem hozzá. A telefonnak nem volt zsinórja.
+- Fölnézett rám, és megigazította a sapkámat.
+- „Na látod, Tomi. Most végre hallgattál rám.”
+A „most végre” mondja ki egyetlen szóval, mi történt egyszer régen; többet ne magyarázz. Nyom: a falon egy fiú régi képe ugyanabban a megállóban. Felirat: „Hívd fel ma.”
+
+## 01-06 20:00 · A 112-es kabátért HARMINC ÉVE nem jött senki
+Rajzolt stílus, színházi ruhatár, bordó, arany, meleg lámpák. Ruhatárosnő (50), öregúr (80).
+- Ruhatáros vagyok. A száztizenkettes kabátért harminc éve nem jött senki.
+- És a zsebe minden este meleg.
+- Egyszer fölpróbáltam. Belenyúltam a zsebébe. És valaki megfogta a kezem.
+- Nem szorította. Csak fogta. Mint aki vár.
+- Többet nem mertem hozzányúlni. De kidobni sem.
+- Tegnap az előadás után egy öregúr állt a pultnál. A tenyerén egy kopott szám. Száztizenkettő.
+- „Tudom, hogy késtem” – mondta.
+- Odaadtam neki a kabátot. Nem vette föl. Csak belenyúlt a zsebébe.
+- Lehunyta a szemét. „Mindig fázott a keze előadás után.”
+- Sokáig álltak így. Mondom: álltak.
+- „Vigye haza” – mondtam. Megrázta a fejét. „Ő imádja ezt a helyet.”
+- Ma este két kabát lóg a száztizenkettesen.
+- Egymás zsebében az ujjuk.
+Nyom: az üres számtábla az első képen, két akasztó egy számon. Az öregúr sorsát ne mondd ki. Felirat: „Kinek a kezét fognád még?”
+
+## 01-07 20:00 · Szilveszterkor az utolsó vonat TAVALY áll meg
+Rajzolt stílus, éjszakai vonat, hó, zöld bársonyülések, arany lámpák. Kalauz (45), fiatal nő, az apa (70, termosszal).
+- Kalauz vagyok. Szilveszterkor az utolsó vonat egy évvel korábban áll meg.
+- Egyetlen percre. Aki leszáll, elmondhatja, amit tavaly nem mondott el.
+- Egy fiú a nagyanyját ölelte meg. Egy asszony csak ennyit kért: „Ne haragudj.”
+- Aztán mindenki visszaszáll. Ez a szabály. Aki lemarad, ott marad.
+- Tizenkét éve kezelem a jegyeket. Én sosem szálltam le.
+- „És maga kihez menne?” – kérdezte egy lány.
+- Kinéztem. A peronon apám állt. A régi kabátjában. Két pohárral.
+- Tavaly nem értem rá. Azt mondtam: majd jövőre.
+- Leszálltam. „Hideg van, kisfiam” – mondta. „Töltsek?”
+- Mögöttem sípolt a vonat. Ötven másodperc. Negyven.
+- Hátranéztem. Aztán odaadtam a sapkámat a lánynak.
+- „A jegyeket, kérem” – hallottam még messziről.
+- Apám kinyitotta a termoszt.
+Nyom: a kalauz táskájában az elején egy fel nem hívott név a telefonon: „Apa”. A lány a végén a sapkában áll az ablakban. Felirat: „Kihez szállnál le?”
+
+## 01-08 20:00 · Újév reggel elsöpröm, amit MEGFOGADTAK
+Rajzolt stílus, üres főutca konfettivel, szürkéskék hajnal, egy narancs mellény. Utcaseprő (55), a lánya (30).
+- Utcaseprő vagyok. Újév reggel elsöpröm, amit az emberek megfogadtak.
+- Ott hever az utcán, apró papírokon. Leszokom. Lefogyok. Szólok neki.
+- Amit elsöprök, azt délre elfelejtik. Ez a munkám.
+- Sosem olvasom el őket. Ma reggel egy a cipőmre tapadt.
+- Megismertem az írást. „Idén megbocsátok apának.”
+- Nyolc éve nem beszéltünk.
+- Föltámadt a szél, és kikapta a kezemből.
+- Futottam utána. Az én koromban. A seprű ott maradt a hóban.
+- A csatornarácsnál értem el. Az utolsó pillanatban.
+- Megfordítottam. A hátulján másik írás volt. Kifakult. Az enyém.
+- „Idén felhívom.” Nyolc évvel ezelőttről.
+- Akkor valaki elsöpörte.
+- Délben megszólalt a csengő.
+- Az utca még tele volt papírral.
+Nyom: a seprűje nyelén nyolc rovás; az első képen egy másik seprű is áll a falnál. Az ajtóban csak a lány csizmája és egy bögre gőze látszik. Felirat: „Mit fogadtál meg, ami még megvan?”
+
+## 01-09 20:00 · Egy kisfiú minden nap visszatekerteti velem a TEGNAPOT
+Rajzolt stílus, órásműhely, réz és meleg barna, kint mindig ugyanaz az eső. Órás (60), kisfiú (rajzban a `kid()` alak, sárga esőkabát).
+- Órás vagyok. Egy kisfiú azt kérte, tekerjem vissza az apja óráját tegnapig.
+- Mosolyogtam. Visszatekertem. „Köszönöm!” – mondta, és kiszaladt az esőbe.
+- Másnap megint jött. „Tegnapig, kérem.” Megint esett.
+- Harmadnap is. Ugyanaz a villamos csöngetett. Ugyanaz az esernyő fordult ki.
+- Ránéztem a naptárra. Kedd. Kinéztem a falra. A ceruzavonásaim. Negyvenegy kedd.
+- „Kisfiam… mi lesz szerdán?”
+- Nem válaszolt. Csak szorította az órát. „Ma még itthon van” – suttogta. „Ma még mesél.”
+- Az egész város állt egy kedden, mert egy kisfiú nem tudott elköszönni.
+- Leültem mellé. „Tudod, mit csinál az óra, ha elengeded?”
+- Megrázta a fejét. „Tovább jár. Hallod? Belül ott marad.”
+- A füléhez tettem. Sokáig hallgatta.
+- Aznap nem kérte, hogy tekerjem vissza.
+- Reggel elállt az eső.
+- Végre szerda lett.
+Nyom: az első képen a falon ceruzavonások; az órán gravírozás: „Bendének, apa”. Betegséget, halált ne mondj ki. Felirat: „Melyik napot élnéd át újra?”
+
+## 01-10 20:00 · A hatos szobában MINDENKI meggyógyul. Senki sem akar ott aludni
+Rajzolt stílus, kórházi folyosó éjjel, halvány türkiz, egy borostyán lámpa. Éjszakás nővér (30), idős beteg férfi, a másik nővér csak halvány alak, régi fityulában.
+- Éjszakás nővér vagyok. A hatos szobában mindenki meggyógyul. Mégsem akar ott aludni senki.
+- „Valaki egész éjjel számol” – mondják. „A fülembe.”
+- Egy bácsi könyörgött, vigyem át máshová. Megígértem neki, hogy ott maradok vele.
+- Éjfélkor hallottam meg. „Egy. Kettő. Három.” Az ágy fölött.
+- Akkor vettem észre, mit számol. A bácsi lélegzetét.
+- Hajnali háromkor lecsukódott a szemem. Csak egy percre.
+- „Harmincegy. Harminckettő.” Csend.
+- Valami hideg megszorította a vállam. „Ébredj! Kihagyott egyet!”
+- Megnyomtam a csengőt. Futottak az orvosok. Időben.
+- Reggel a bácsi kért egy kávét.
+- A raktárban találtam egy régi fényképet. Fiatal nővér, hatos szoba. A hátulján ennyi:
+- „Elaludtam. Bocsáss meg.”
+- Este odatettem az ágyhoz egy második széket.
+- „Pihenj egy kicsit” – mondtam. „Most én számolok.”
+Nyom: az elején a hatos szobában van egy üres szék, amelyet reggel mindig az ágy mellett találnak. Beavatkozást, sebet ne mutass. Felirat: „Köszönd meg egy éjszakásnak!”
 
 ## Tartalék ötletek (csak ha megfelelnek a lécnek, teljes szöveggé átírva)
 
