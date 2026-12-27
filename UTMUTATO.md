@@ -93,6 +93,7 @@ The reference for quality and style is `studio/mintak/osztalykep` (use this as t
 
 ## 3. Upload
 1. `bash studio/kozzetesz.sh /home/claude/munka/Cim.mp4` prints the public URL. Check it answers 200 with the right size.
+   The English task uses the same `videok` branch at about the same time and the script replaces everything on it (on 2026-12-27 this deleted our file between two upload attempts: error 404). If the branch holds a fresh video of the other task, clone the branch, add the file next to it with a normal push, and give Zapier the link with the commit hash instead of `videok`; that link does not change.
 2. Zapier, YouTube (`YouTubeV4CLIAPI`), action `upload_video`: title as in the growth rules, a 1-2 sentence teaser + the machine-voice line + `#shorts #rémtörténet #animáció #horror`, video = the URL, category_id 1, made_for_kids false, default_language hu, default_audio_language hu, notify_subscribers false, and the privacy_status that the scheduled task states.
 3. Upload once only. If the result is unclear, look for the video on the channel before trying again.
 4. Add a row to SZTORIK.md (date with slot such as `2026-12-24 08:00`, title, premise and twist, video id, status), commit to main and push.
