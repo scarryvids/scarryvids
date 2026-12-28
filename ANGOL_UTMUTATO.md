@@ -55,6 +55,7 @@ Compare with the last six rows of ANGOL_SZTORIK.md:
 
 - Drawn, grown-up look in English (woman with a headset, attic, kitchen seen from above, coat, police at the house, phone; whispering and imitated voices): `studio/mintak/hivas_en`. Copy `studio/mintak/hosszu`, then film.py of `hangosbemondo`, then these files over it; `hangok_en.py` voices, `uj.py` shots, `aud_uj.py` sound (it needs v/ and a.wav is joined as in step 4).
 - Newest drawn English sample, complete in itself apart from `hosszu` and `tukrok/uj.py` (copied as tuk.py): `studio/mintak/lepesek_en`: hand holding a phone with any screen (`handph`), step counter, map route, bedroom night camera, yellow house in snow, `boy()`, photo wall, door locks, mugs, closing eyelids, note on a pillow. `lines.py` = voice lines. The voice skips "opened" and "gets": use other words.
+- Newest: `studio/mintak/barlang_en` (copy `hosszu`, then `lepesek_en/film.py`, `tukrok/uj.py` as tuk.py, then these): people in numbered helmets with lamps (`hact`), cave hall, shaft with a rope, pit with a ring of sky, sunny meadow, six-strip split screen, scratched wall, glowing eyes, long pale hand, cheering crowd. The voice skips "minutes" (write "min its" for the voice, then put the caption text back in v/d.json); a single short word like "Six." is clear with voices 11, 14, 16, 19, unclear with 12, 13, 15, 17, 26.
 - English sample with a dog (head, lying, sitting, growling), a folding poster, an armchair room, a hall and rain: `studio/mintak/kutya_en`.
 
 ## 5. Publish

@@ -2,23 +2,6 @@
 
 The owner said on 2026-12-25 that the stories on BOTH channels were not good enough, and asked for stories you watch to the end even if you do not want to. These scripts replace the "write five ideas" step for their slots. Film them as written; polish single words only if the voice stumbles. If a slot was missed, use its script in the next free slot. When none is left, write new ones that pass section 2 of ANGOL_UTMUTATO.md, at this level or better. Delete a script here once it is in ANGOL_SZTORIK.md.
 
-## 3. 12-26 evening · We Were FIVE in the Cave. Something Said SIX.
-Format: countdown / count-off. Pitch black, only helmet lamps; every voice different, narrator is a young man.
-- There are five of us in the cave. Every ten minutes, we count.
-- One. Two. Three. Four. Five. (pause, from the dark) ...Six.
-- Nobody moved. "Very funny," said the leader. "Again."
-- One. Two. Three. Four. Five. Six.
-- The man we came to rescue had been down here for three days. He started to cry.
-- "Don't stop counting," he whispered. "It's when it's quiet that it comes close."
-- "The first night, it could only say one."
-- So we climbed, and we counted. For two hours, it counted with us. Always a little nearer.
-- Then: daylight. The rope. One by one, they pulled us out.
-- On the grass, the leader counted for the last time.
-- One. Two. Three. Four. (pause) Six.
-- Everybody cheered.
-- (dark again) I'm number five. I was shouting the whole time.
-Clue: from the middle on, number five's lamp is the last in the line and once flickers. Last picture: his lamp far down, and above him the ring of daylight with five silhouettes, one waving wrongly. Do not explain. On-screen: "Count them again."
-
 ## 4. 12-27 morning · They Paid Me for a Fire That Hadn't Happened
 Format: letter + ticking clock. A clock is on screen in every shot, always later.
 - The insurance paid me for the fire. There was no fire.
