@@ -1,5 +1,18 @@
 # Scaryvids: how each video is made
 
+## TÍZNAPOS PRÓBA (owner's yes: 2026-12-29; episodes of 12-30 to 01-08) - overrides everything below that says otherwise
+**Why:** on 12-29 both channels were stuck at 1000-2000 views. Only about 52% of the Hungarian and 47% of the English viewers stay after the first moments (engagedViews / views). Hungarian "Ebben a városban..." Shorts of another channel reached 99 000-449 000 each (eight videos). Our own rules had cut this format down and changed the form every time, so the viewer never met a series.
+1. **One series.** Every video, both slots: title and first spoken line start with "Ebben a városban", then ONE strange rule. The rule "at most once in six" and "a different format every time" are suspended. The two looks stay (08:00 cartoon, 20:00 drawn): the test also shows which look keeps more viewers. The town is Homályvár: on a sign or not at all, never in the first line.
+2. **45-60 s, 75-105 spoken words** in both slots. One rule, two or three steps, one twist. If a viewer needs an explanation, cut.
+3. **First 2 seconds:** the strange thing is already on screen, large, moving and readable without sound; the rule is spoken from the first frame. No fade-in, no establishing shot, no silence. By second 6 the danger is clear.
+4. **A new picture every 2-3 seconds**, large faces, subtitles of at most two short lines.
+5. **The end:** the last spoken line is the twist. Then at most 2.5 seconds with the choice in large letters (two options), nothing spoken, no "iratkozz fel" screen. The same question goes on the first line of the description, with "Írd meg kommentben!".
+6. **What must still differ** from episode to episode: rule, place, colours, hero, music, twist. No repeated story, and nothing taken from another channel: only the title form is common property. YouTube does not pay for interchangeable videos, so each episode needs its own drawn places.
+7. **Part 2** only for a video that has at least twice the channel's median views after 3 days, or that TERV.md marks as two-part. Title ends with "(2. rész)"; it must be understandable in the first 5 seconds without part 1.
+8. **At least 5 hours between two public videos.** If a late video would go out less than 5 hours before the next slot, keep it private, tell the owner, and give its script the next free slot.
+9. No teaser videos during the test.
+10. **Measure.** SZTORIK.md gets the episode number. Sunday 01-03, 20:00 run: per video stay rate (engagedViews / views), averageViewPercentage, comments, views after 48 h; cartoon against drawn; change one thing; write the scripts of 01-04 to 01-08 into TERV.md. Sunday 01-10: final result in plain words against the goal (stay rate 60%, later 70%) and a clear proposal: go on, change or drop. Do not hide a failure. Numbers of the last two or three days are missing from the analytics; say so.
+
 **Two videos a day (the owner's decision, 2026-12-27, because three used up his weekly limit): public at 08:00 and 20:00 Europe/Budapest. The 17:00 slot no longer exists; wherever this guide still mentions 17:00 or three a day, two a day applies.** Each run makes one, for the next slot. Upload it privately as soon as it is ready, check it, wait for the slot, then make it public. If it is ready late, publish it at once; never before its slot. Quality comes before the count: if a video is not good enough, leave it private and say so.
 
 **Every video is a YouTube Short:** vertical 9:16 (1080x1920) and always under 3 minutes, with #shorts in the description. Keep faces and subtitles out of the bottom 350 px and the right 120 px where possible, because the Shorts buttons cover them.

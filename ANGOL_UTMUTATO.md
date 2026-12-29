@@ -1,5 +1,19 @@
 # scarryvideosEN: how the English videos are made
 
+## TEN-DAY TEST (owner's yes: 2026-12-29; from the 12-29 evening slot to 01-08) - overrides everything below that says otherwise
+**Why:** about 47% of the viewers stay after the first moments, and most videos stop at 1000-1400 views. "In This Town..." Shorts of 27-31 s on another channel went from 15 000-40 000 views in mid December to 2-3 million at Christmas. A thriller with a decision for the viewer got over 1100 comments.
+1. **One series.** Every title and first spoken line starts with "In this town", then ONE strange rule. Section 3 ("Not templated") is suspended for format and title shape; it still holds for place, palette, hero, music and twist.
+2. **25-35 s, 60-85 spoken words.** One rule, one escalation, one twist.
+3. **First 2 seconds:** the strange thing is already on screen, large, moving and readable without sound; the voice starts on the first frame. No fade-in, no establishing shot.
+4. A new picture every 2-3 seconds, large faces, captions of at most two short lines.
+5. **The end:** the last spoken line is the twist, then at most 2 seconds with the choice in large letters. Nothing spoken, no subscribe screen. The same question is the first line of the description, with "Tell me in the comments."
+6. Our own stories, characters and drawings only; the title form is the only thing shared. No gore, no body parts cut off, no hurt children, even though some popular videos do that.
+7. **Part 2** only for a video with at least twice the channel's median views after 3 days.
+8. **At least 5 hours between two public videos.** On 12-28 two went out 15 seconds apart: 1169 and 136 views. A late video waits for the next free slot instead.
+9. **Titles always say what is strange.** Ask the owner to paste our title when he uploads by hand.
+10. **Measure:** Sunday 01-03 evening: stay rate (engagedViews / views), averageViewPercentage, comments, views after 48 h; change one thing; write the missing scripts. Sunday 01-10: final result in plain words against the goal (60%, later 70%), with a proposal. The analytics lag two to three days; say so.
+Scripts: ANGOL_TERV.md, first one first. No trend look is needed while scripts are left.
+
 **From 2026-12-24 the owner wants TWO English videos a day, morning and evening (New York time). There is no afternoon video. This replaces every mention of three a day.** Reason: Zapier seems to allow about 5 YouTube uploads a day for both channels together (3 Hungarian + 2 English), so never upload the same video twice.
 
 Channel: scarryvideosEN, @scarryvideosen, UCXWGptf7keAtJdB-ZiARsiA. In Zapier it is the YouTube connection titled "YouTube #2". Before every upload, look up the channel of the connection and compare the id. Never upload to the Hungarian channel (UC-PLp1JyfDMYmeBS3JgbVfQ) from here.
