@@ -2,19 +2,6 @@
 
 Read "TEN-DAY TEST" at the top of ANGOL_UTMUTATO.md first. Film the first script that is still here, as written; polish a word only if the voice stumbles. Delete it once it is in ANGOL_SZTORIK.md. The Sunday 01-03 evening run writes the remaining scripts (to 01-08 evening) from the first results, in the same form. The last picture shows the choice on screen, never spoken.
 
-## 2 · In This Town, You Get ONE Lie a Day 😨
-Bright yellow kitchen, rain outside. Dad narrates. First frame: a man at the breakfast table whose mouth is simply missing (clean, cartoon-like, no wound).
-- In this town, you get one lie a day.
-- Tell two, and your mouth is gone until morning.
-- Mom used hers at breakfast. "I love this drawing."
-- At night, a man knocked. "Are you a police officer?" "Yes."
-- "Are you alone?" "Yes."
-- And his mouth was gone.
-- Two lies. So he was not alone.
-- "Don't worry," said Mom. "Nobody is behind you."
-- Then her mouth was gone.
-Choice: "TURN AROUND or DON'T?"
-
 ## 3 · In This Town, Nobody Looks UP After 9 PM 😨
 Quiet street, everyone walking with umbrellas in dry weather. First frame: a whole street staring at the ground.
 - In this town, nobody looks up after nine.
