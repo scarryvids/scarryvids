@@ -2,19 +2,6 @@
 
 Read "TEN-DAY TEST" at the top of ANGOL_UTMUTATO.md first. Film the first script that is still here, as written; polish a word only if the voice stumbles. Delete it once it is in ANGOL_SZTORIK.md. The Sunday 01-03 evening run writes the remaining scripts (to 01-08 evening) from the first results, in the same form. The last picture shows the choice on screen, never spoken.
 
-## 1 · In This Town, the Bell Counts Who's ASLEEP 😨
-Bell tower at night, snow-blue and brass. Keeper (60), lantern. First frame: huge bell, a counter reading 211.
-- In this town, the bell rings once for everyone asleep.
-- I'm the keeper. I never sleep. So it rings two hundred eleven.
-- Last night, it rang two hundred twelve.
-- Somebody new was sleeping in town.
-- I checked every house. Every bed. Nobody.
-- Then I climbed back up, and heard snoring.
-- Above me. Inside the bell.
-- The snoring stopped.
-- And the bell rang. Two hundred eleven.
-Choice: "RUN or HIDE?"
-
 ## 2 · In This Town, You Get ONE Lie a Day 😨
 Bright yellow kitchen, rain outside. Dad narrates. First frame: a man at the breakfast table whose mouth is simply missing (clean, cartoon-like, no wound).
 - In this town, you get one lie a day.

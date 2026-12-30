@@ -1,0 +1,15 @@
+N=(26,1.04,.95)
+L=[("a1",N,"In this town, the bell rings once for everyone asleep."),
+("a2",N,"I'm the keeper. I never sleep."),
+("a2b",N,"So it rings two hundred eleven."),
+("a3",N,"Last night, it rang two hundred twelve."),
+("a4",N,"Somebody new was sleeping in town."),
+("a5",N,"I checked every house."),
+("a5b",N,"Every bed."),
+("a5c",N,"Nobody."),
+("a6",N,"Then I climbed back up, and heard snoring."),
+("a7",N,"Above me."),
+("a7b",N,"Inside the bell."),
+("a8",N,"The snoring stopped."),
+("a9",N,"And the bell rang."),
+("a9b",(26,.92,.95),"Two hundred eleven.")]
