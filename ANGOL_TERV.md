@@ -2,19 +2,6 @@
 
 Read "TEN-DAY TEST" at the top of ANGOL_UTMUTATO.md first. Film the first script that is still here, as written; polish a word only if the voice stumbles. Delete it once it is in ANGOL_SZTORIK.md. The Sunday 01-03 evening run writes the remaining scripts (to 01-08 evening) from the first results, in the same form. The last picture shows the choice on screen, never spoken.
 
-## 3 · In This Town, Nobody Looks UP After 9 PM 😨
-Quiet street, everyone walking with umbrellas in dry weather. First frame: a whole street staring at the ground.
-- In this town, nobody looks up after nine.
-- I moved here Monday. On Tuesday, I looked.
-- Just stars. Thousands of them.
-- I told my neighbor. He dropped his cup.
-- "Stars? It has been cloudy here for nine years."
-- "Then what did I see?"
-- "What did they do when you looked?"
-- I thought about it.
-- "They blinked."
-Choice: "Would you look AGAIN?"
-
 ## 4 · In This Town, a Machine Sells What You'll LOSE Tomorrow 😨
 Neon vending machine in fog. Man (30), green jacket. First frame: his own keys behind the glass, $1.
 - In this town, a machine sells what you will lose tomorrow.
