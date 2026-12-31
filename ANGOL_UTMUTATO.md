@@ -1,5 +1,7 @@
 # scarryvideosEN: how the English videos are made
 
+**Since 2026-12-31 the owner publishes the videos himself. Do NOT upload anything and do not change any video's visibility. Send him the finished file with title, description, pinned comment (each in its own copyable block) and short upload steps in Hungarian. This replaces section 5, `kozzetesz.sh` and every other upload rule below. Read the channel only for statistics.**
+
 ## TEN-DAY TEST (owner's yes: 2026-12-29; from the 12-29 evening slot to 01-08) - overrides everything below that says otherwise
 **Why:** about 47% of the viewers stay after the first moments, and most videos stop at 1000-1400 views. "In This Town..." Shorts of 27-31 s on another channel went from 15 000-40 000 views in mid December to 2-3 million at Christmas. A thriller with a decision for the viewer got over 1100 comments.
 1. **One series.** Every title and first spoken line starts with "In this town", then ONE strange rule. Section 3 ("Not templated") is suspended for format and title shape; it still holds for place, palette, hero, music and twist.
