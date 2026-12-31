@@ -1,5 +1,7 @@
 # Scaryvids: how each video is made
 
+**HUNGARIAN CHANNEL: THE OWNER UPLOADS (his decision, 2026-12-31).** Do not upload to YouTube, do not put the file on the `videok` branch and do not change any video's visibility. Make the video, send him the file with the title, description, pinned comment and short steps for uploading it himself. This overrides section 3 and every other line here about uploading or publishing. In SZTORIK.md the status is "elkészült, a felhasználó teszi ki", the video id is "–".
+
 ## TÍZNAPOS PRÓBA (owner's yes: 2026-12-29; episodes of 12-30 to 01-08) - overrides everything below that says otherwise
 **Why:** on 12-29 both channels were stuck at 1000-2000 views. Only about 52% of the Hungarian and 47% of the English viewers stay after the first moments (engagedViews / views). Hungarian "Ebben a városban..." Shorts of another channel reached 99 000-449 000 each (eight videos). Our own rules had cut this format down and changed the form every time, so the viewer never met a series.
 1. **One series.** Every video, both slots: title and first spoken line start with "Ebben a városban", then ONE strange rule. The rule "at most once in six" and "a different format every time" are suspended. The two looks stay (08:00 cartoon, 20:00 drawn): the test also shows which look keeps more viewers. The town is Homályvár: on a sign or not at all, never in the first line.
